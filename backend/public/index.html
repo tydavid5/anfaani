@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anfààní, Jobs open to where you live</title>
+<meta name="description" content="Anfààní lists live remote and on site jobs and shows plainly whether each one is open to where you live.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M6 28 V14 Q6 4 16 4 Q26 4 26 14 V28' fill='none' stroke='%234F46E5' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M16 28 V10 L23 13 V28 Z' fill='%234F46E5'/%3E%3C/svg%3E">
+<style>
+  :root { --indigo:#4F46E5; --indigo-dark:#4338CA; --ink:#111116; --ink2:#3F3F46; --ink3:#5C5C66; --line:#E4E4E7; --bg:#FFFFFF; --soft:#F4F4F8; --red:#A63624; --red-bg:#FDF0ED; --green:#166534; --green-bg:#EDF7F0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background:var(--bg); color:var(--ink); line-height:1.5; }
+  a { color:var(--indigo); }
+  header { border-bottom:1px solid var(--line); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 16px; }
+  .topbar { display:flex; align-items:center; gap:12px; padding:14px 0; }
+  .topbar .logo { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--indigo); font-weight:800; font-size:22px; }
+  .topbar .logo svg { display:block; }
+  .topbar nav { margin-left:auto; display:flex; gap:16px; font-size:14px; }
+  .topbar nav a { color:var(--ink2); text-decoration:none; }
+  .hero { padding:36px 0 8px; }
+  .hero h1 { font-size:32px; line-height:1.15; margin:0 0 8px; letter-spacing:-0.5px; }
+  .hero p { margin:0 0 20px; color:var(--ink2); font-size:17px; max-width:640px; }
+  .trust { background:var(--red-bg); color:var(--red); border:1px solid #F3C6BC; border-radius:10px; padding:10px 14px; font-weight:600; font-size:14px; margin:0 0 20px; }
+  .search { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px; }
+  .search input[type="search"], .search select { font:inherit; padding:11px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; color:var(--ink); }
+  .search input[type="search"] { flex:1 1 220px; min-width:180px; }
+  .search select { flex:0 1 auto; }
+  .search button { font:inherit; font-weight:700; background:var(--indigo); color:#fff; border:0; border-radius:10px; padding:11px 18px; cursor:pointer; }
+  .search button:hover { background:var(--indigo-dark); }
+  .checkrow { display:flex; flex-wrap:wrap; gap:16px; align-items:center; font-size:14px; color:var(--ink2); margin:4px 0 20px; }
+  .checkrow label { display:flex; gap:6px; align-items:center; cursor:pointer; }
+  .stats { display:flex; gap:24px; flex-wrap:wrap; font-size:14px; color:var(--ink3); margin:0 0 24px; }
+  .stats b { color:var(--ink); font-size:18px; display:block; }
+  #status { font-size:14px; color:var(--ink3); margin:8px 0 16px; }
+  .card { border:1px solid var(--line); border-radius:14px; padding:16px; margin:0 0 14px; background:#fff; }
+  .card h2 { font-size:18px; margin:0 0 2px; }
+  .card h2 a { color:var(--ink); text-decoration:none; }
+  .card h2 a:hover { color:var(--indigo); text-decoration:underline; }
+  .meta { color:var(--ink3); font-size:14px; margin:0 0 8px; }
+  .elig { font-size:14px; padding:8px 10px; border-radius:8px; margin:0 0 8px; background:var(--soft); }
+  .elig .yes { color:var(--green); font-weight:700; }
+  .elig .no { color:var(--red); font-weight:700; }
+  .elig .unk { color:var(--ink3); font-weight:700; }
+  .salary { font-size:14px; color:var(--ink2); margin:0 0 8px; }
+  .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:10px; }
+  .btn { font:inherit; font-size:14px; font-weight:700; padding:8px 14px; border-radius:9px; cursor:pointer; text-decoration:none; display:inline-block; }
+  .btn-primary { background:var(--indigo); color:#fff; border:0; }
+  .btn-primary:hover { background:var(--indigo-dark); }
+  .btn-ghost { background:#fff; color:var(--ink); border:1px solid var(--line); }
+  .btn-ghost:hover { border-color:var(--indigo); color:var(--indigo); }
+  .btn-ghost.saved { color:var(--indigo); border-color:var(--indigo); }
+  .warn { color:var(--red); font-size:13px; font-weight:600; margin:8px 0 0; }
+  .loadmore { text-align:center; margin:20px 0 8px; }
+  section.block { padding:28px 0; border-top:1px solid var(--line); }
+  section.block h2 { font-size:22px; margin:0 0 6px; }
+  section.block p { color:var(--ink2); margin:0 0 16px; max-width:640px; }
+  .alertform { display:flex; flex-wrap:wrap; gap:8px; }
+  .alertform input, .alertform select { font:inherit; padding:11px 12px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+  .alertform input[type="email"] { flex:1 1 240px; min-width:200px; }
+  .alertform button { font:inherit; font-weight:700; background:var(--indigo); color:#fff; border:0; border-radius:10px; padding:11px 18px; cursor:pointer; }
+  .alertform button:hover { background:var(--indigo-dark); }
+  .consent { font-size:13px; color:var(--ink3); width:100%; }
+  #alertMsg { font-size:14px; margin-top:10px; }
+  #alertMsg.ok { color:var(--green); font-weight:600; }
+  #alertMsg.err { color:var(--red); font-weight:600; }
+  footer { border-top:1px solid var(--line); padding:20px 0 32px; color:var(--ink3); font-size:13px; }
+  .reportbox { margin-top:10px; display:none; }
+  .reportbox select { font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; }
+  .reportbox button { font:inherit; font-size:14px; font-weight:700; background:#fff; border:1px solid var(--line); border-radius:8px; padding:8px 12px; cursor:pointer; }
+  @media (max-width:560px) { .hero h1 { font-size:26px; } .topbar nav { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <a class="logo" href="/">
+      <svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 28 V14 Q6 4 16 4 Q26 4 26 14 V28" fill="none" stroke="#4F46E5" stroke-width="3.5" stroke-linecap="round"/><path d="M16 28 V10 L23 13 V28 Z" fill="#4F46E5"/><circle cx="20.5" cy="20" r="1.4" fill="#FFFFFF"/></svg>
+      Anfààní
+    </a>
+    <nav>
+      <a href="#jobs">Jobs</a>
+      <a href="#alerts">Job alerts</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Jobs open to where you live.</h1>
+    <p>Every card says plainly whether the job is open to Nigeria, to Africa, or worldwide, so you stop wasting applications on roles marked remote that are not actually open to you.</p>
+    <p class="trust">Never pay to apply. A real employer never asks you to pay for a job, a test, or training.</p>
+
+    <form class="search" id="searchForm">
+      <input type="search" id="q" placeholder="Search by title, skill, or company" aria-label="Search jobs">
+      <select id="mode" aria-label="Work mode">
+        <option value="any">Any work mode</option>
+        <option value="remote">Remote</option>
+        <option value="hybrid">Hybrid</option>
+        <option value="onsite">On site</option>
+      </select>
+      <select id="field" aria-label="Field">
+        <option value="">All fields</option>
+      </select>
+      <button type="submit">Search</button>
+    </form>
+    <div class="checkrow">
+      <label><input type="checkbox" id="nigeriaOnly"> Open to Nigeria only</label>
+      <label><input type="checkbox" id="savedOnly"> Saved jobs only</label>
+    </div>
+
+    <div class="stats" id="stats">
+      <div><b id="statTotal">…</b> live jobs</div>
+      <div><b id="statNigeria">…</b> open to Nigeria</div>
+      <div><b id="statUpdated">…</b> last updated</div>
+    </div>
+  </div>
+
+  <div id="status" role="status">Loading live jobs…</div>
+  <div id="jobs"></div>
+  <div class="loadmore"><button class="btn btn-ghost" id="loadMore" type="button">Load more jobs</button></div>
+
+  <section class="block" id="alerts">
+    <h2>Get job alerts by email</h2>
+    <p>Tell us your field and where you want to work. We email you when a new job matches. No account, no spam, and you can stop the alert any time.</p>
+    <form class="alertform" id="alertForm">
+      <input type="email" id="alertEmail" placeholder="Your email address" required aria-label="Email address">
+      <input type="text" id="alertField" placeholder="Field, for example Nursing" required aria-label="Field">
+      <select id="alertLocation" aria-label="Location">
+        <option value="anywhere">Anywhere</option>
+        <option value="Nigeria">Nigeria</option>
+        <option value="Africa">Africa</option>
+        <option value="Worldwide">Worldwide</option>
+      </select>
+      <select id="alertMode" aria-label="Work mode">
+        <option value="any">Any mode</option>
+        <option value="remote">Remote</option>
+        <option value="hybrid">Hybrid</option>
+        <option value="onsite">On site</option>
+      </select>
+      <label class="consent"><input type="checkbox" id="alertConsent" required> I agree to receive job alert emails from Anfààní.</label>
+      <button type="submit">Set up my alert</button>
+    </form>
+    <div id="alertMsg" role="status"></div>
+  </section>
+
+  <section class="block" id="about">
+    <h2>About Anfààní</h2>
+    <p>Anfààní means advantage, opportunity, and benefit. Listings here come from live public job feeds and are refreshed several times a day. Salary is shown only when the employer gives it. Apply on the employer's own site, through the link on each card. Saved jobs stay on this device.</p>
+    <p>Found a listing that looks wrong or asks for payment? Use Report on the card. It goes to the Anfààní team for review.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Anfààní. Jobs open to where you live. Listings are refreshed from public feeds, apply links go to the original employer.
+  </div>
+</footer>
+
+<script>
+(function () {
+  var API = "";
+  var jobsEl = document.getElementById("jobs");
+  var statusEl = document.getElementById("status");
+  var loadMoreBtn = document.getElementById("loadMore");
+  var jobs = [];
+  var offset = 0;
+  var total = 0;
+  var limit = 20;
+  var fieldsSeen = {};
+
+  function deviceId() {
+    var id = localStorage.getItem("anfaani-device-v1");
+    if (!id) { id = "device-" + Date.now() + "-" + Math.random().toString(36).slice(2, 10); localStorage.setItem("anfaani-device-v1", id); }
+    return id;
+  }
+  function savedIds() {
+    try { return JSON.parse(localStorage.getItem("anfaani-saved-v1") || "[]"); } catch (e) { return []; }
+  }
+  function setSavedIds(ids) { localStorage.setItem("anfaani-saved-v1", JSON.stringify(ids)); }
+  function isSaved(id) { return savedIds().indexOf(id) !== -1; }
+
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+  function fmtDate(d) { if (!d) return ""; try { return new Date(d).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" }); } catch (e) { return ""; } }
+  function salaryText(j) { if (j.salary == null || j.salary === "") return ""; var s = typeof j.salary === "object" ? (j.salary.min || j.salary.max ? [j.salary.min, j.salary.max].filter(Boolean).join(" - ") + (j.salary.currency ? " " + j.salary.currency : "") : "") : j.salary; return s ? "Salary: " + s : ""; }
+  function eligLine(j) {
+    var e = j.eligibility || {};
+    function word(v) { if (v === "yes") return '<span class="yes">Yes</span>'; if (v === "no") return '<span class="no">No</span>'; return '<span class="unk">Not stated</span>'; }
+    var tz = e.timezoneOverlapWAT == null ? "Timezone overlap with WAT: not stated" : "Timezone overlap with WAT: about " + e.timezoneOverlapWAT + " hours";
+    return "Open to Nigeria: " + word(e.openToNigeria) + " &middot; Open to Africa: " + word(e.openToAfrica) + " &middot; Worldwide: " + word(e.openToWorldwide) + "<br>" + esc(tz);
+  }
+
+  function cardHTML(j) {
+    var saved = isSaved(j.id);
+    return '<article class="card" data-id="' + esc(j.id) + '">' +
+      '<h2><a href="' + esc(j.applyUrl) + '" target="_blank" rel="noopener">' + esc(j.title) + '</a></h2>' +
+      '<p class="meta">' + esc(j.company || "") + (j.location ? " &middot; " + esc(j.location) : "") + (j.workMode ? " &middot; " + esc(j.workMode) : "") + (j.field ? " &middot; " + esc(j.field) : "") + (j.postedDate ? " &middot; Posted " + esc(fmtDate(j.postedDate)) : "") + '</p>' +
+      '<p class="elig">' + eligLine(j) + '</p>' +
+      (salaryText(j) ? '<p class="salary">' + esc(salaryText(j)) + '</p>' : "") +
+      '<div class="actions">' +
+        '<a class="btn btn-primary" href="' + esc(j.applyUrl) + '" target="_blank" rel="noopener">Apply on ' + esc(j.source || "employer site") + '</a>' +
+        '<button class="btn btn-ghost' + (saved ? " saved" : "") + '" type="button" data-save="' + esc(j.id) + '">' + (saved ? "Saved" : "Save job") + '</button>' +
+        '<button class="btn btn-ghost" type="button" data-report="' + esc(j.id) + '">Report</button>' +
+      '</div>' +
+      '<p class="warn">Never pay to apply.</p>' +
+      '<div class="reportbox" id="report-' + esc(j.id) + '">' +
+        '<select aria-label="Report reason"><option value="asks_for_payment">Asks for payment</option><option value="fake_or_scam">Looks fake or a scam</option><option value="wrong_location">Wrong location or eligibility</option><option value="expired">Expired or filled</option><option value="other">Other</option></select> ' +
+        '<button type="button" data-send-report="' + esc(j.id) + '">Send report</button> <span class="report-msg"></span>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function render(append) {
+    if (!append) jobsEl.innerHTML = "";
+    jobsEl.insertAdjacentHTML("beforeend", jobs.map(cardHTML).join(""));
+    statusEl.textContent = jobs.length === 0 ? "No jobs match that search yet. Try a wider search, or set a job alert below." : "Showing " + jobs.length + " of " + total + " matching jobs.";
+    loadMoreBtn.style.display = jobs.length < total ? "" : "none";
+  }
+
+  function params() {
+    var p = new URLSearchParams();
+    var q = document.getElementById("q").value.trim();
+    if (q) p.set("q", q);
+    var mode = document.getElementById("mode").value;
+    if (mode !== "any") p.set("mode", mode);
+    var field = document.getElementById("field").value;
+    if (field) p.set("field", field);
+    if (document.getElementById("nigeriaOnly").checked) p.set("nigeria_only", "true");
+    p.set("limit", String(limit));
+    p.set("offset", String(offset));
+    return p;
+  }
+
+  function load(reset) {
+    if (reset) { offset = 0; jobs = []; }
+    var savedOnly = document.getElementById("savedOnly").checked;
+    if (savedOnly) {
+      var ids = savedIds();
+      if (ids.length === 0) { jobs = []; total = 0; render(false); return; }
+      fetch(API + "/api/jobs?limit=100").then(function (r) { return r.json(); }).then(function (data) {
+        jobs = (data.jobs || []).filter(function (j) { return ids.indexOf(j.id) !== -1; });
+        total = jobs.length;
+        render(false);
+      }).catch(function () { statusEl.textContent = "Could not load saved jobs. Check your connection and try again."; });
+      return;
+    }
+    statusEl.textContent = "Loading live jobs…";
+    fetch(API + "/api/jobs?" + params().toString()).then(function (r) { return r.json(); }).then(function (data) {
+      var fresh = data.jobs || [];
+      total = data.total || 0;
+      jobs = reset ? fresh : jobs.concat(fresh);
+      fresh.forEach(function (j) { if (j.field && !fieldsSeen[j.field]) { fieldsSeen[j.field] = true; var o = document.createElement("option"); o.value = j.field; o.textContent = j.field; document.getElementById("field").appendChild(o); } });
+      render(false);
+    }).catch(function () { statusEl.textContent = "Could not load jobs. The job feed may be down, check your connection and try again."; });
+  }
+
+  function loadStats() {
+    fetch(API + "/api/health").then(function (r) { return r.json(); }).then(function (h) {
+      document.getElementById("statTotal").textContent = h.jobs != null ? h.jobs : "…";
+      document.getElementById("statUpdated").textContent = h.fetched_at ? fmtDate(h.fetched_at) : "…";
+    }).catch(function () {});
+    fetch(API + "/api/jobs?nigeria_only=true&limit=1").then(function (r) { return r.json(); }).then(function (d) {
+      document.getElementById("statNigeria").textContent = d.total != null ? d.total : "…";
+    }).catch(function () {});
+  }
+
+  document.getElementById("searchForm").addEventListener("submit", function (e) { e.preventDefault(); load(true); });
+  document.getElementById("mode").addEventListener("change", function () { load(true); });
+  document.getElementById("field").addEventListener("change", function () { load(true); });
+  document.getElementById("nigeriaOnly").addEventListener("change", function () { load(true); });
+  document.getElementById("savedOnly").addEventListener("change", function () { load(true); });
+  loadMoreBtn.addEventListener("click", function () { offset += limit; load(false); });
+
+  jobsEl.addEventListener("click", function (e) {
+    var saveBtn = e.target.closest("[data-save]");
+    if (saveBtn) {
+      var id = saveBtn.getAttribute("data-save");
+      var ids = savedIds();
+      var i = ids.indexOf(id);
+      if (i === -1) ids.push(id); else ids.splice(i, 1);
+      setSavedIds(ids);
+      saveBtn.textContent = i === -1 ? "Saved" : "Save job";
+      saveBtn.classList.toggle("saved", i === -1);
+      fetch(API + "/api/saved", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ device_id: deviceId(), job_id: id, action: i === -1 ? "add" : "remove" }) }).catch(function () {});
+      return;
+    }
+    var reportBtn = e.target.closest("[data-report]");
+    if (reportBtn) {
+      var box = document.getElementById("report-" + reportBtn.getAttribute("data-report"));
+      if (box) box.style.display = box.style.display === "block" ? "none" : "block";
+      return;
+    }
+    var sendBtn = e.target.closest("[data-send-report]");
+    if (sendBtn) {
+      var jid = sendBtn.getAttribute("data-send-report");
+      var box2 = document.getElementById("report-" + jid);
+      var reason = box2 ? box2.querySelector("select").value : "other";
+      var msg = box2 ? box2.querySelector(".report-msg") : null;
+      fetch(API + "/api/reports", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ job_id: jid, reason: reason }) }).then(function (r) { return r.json(); }).then(function (d) {
+        if (msg) msg.textContent = d.ok ? "Report sent, thank you." : "Could not send the report.";
+      }).catch(function () { if (msg) msg.textContent = "Could not send the report."; });
+    }
+  });
+
+  document.getElementById("alertForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var msg = document.getElementById("alertMsg");
+    msg.className = ""; msg.textContent = "Setting up your alert…";
+    fetch(API + "/api/alerts", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
+      email: document.getElementById("alertEmail").value.trim(),
+      field: document.getElementById("alertField").value.trim(),
+      location: document.getElementById("alertLocation").value,
+      mode: document.getElementById("alertMode").value,
+      consent: document.getElementById("alertConsent").checked
+    }) }).then(function (r) { return r.json(); }).then(function (d) {
+      if (d.ok) { msg.className = "ok"; msg.textContent = "Your alert is on. A welcome email is on its way, and we will email you when a new job matches."; }
+      else { msg.className = "err"; msg.textContent = d.error || "Could not set up the alert."; }
+    }).catch(function () { msg.className = "err"; msg.textContent = "Could not set up the alert. Check your connection and try again."; });
+  });
+
+  loadStats();
+  load(true);
+})();
+</script>
+</body>
+</html>
