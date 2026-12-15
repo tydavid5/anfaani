@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { analyseEligibility } from "../src/eligibility.js";
 import { inferField } from "../src/fields.js";
 import { normaliseJob, normaliseUrl, dedupeJobs } from "../src/normalize.js";
+import { parseWeWorkRemotelyFeed } from "../src/fetch-jobs.js";
 
 test("eligibility: Nigeria named is yes, 8h overlap", () => {
   const e = analyseEligibility("Lagos, Nigeria");
@@ -64,4 +65,80 @@ test("dedupeJobs: same apply URL counted once", () => {
   const a = normaliseJob({ title: "A", company: "C", applyUrl: "https://example.com/j/1" }, "RemoteOK");
   const b = normaliseJob({ title: "A", company: "C", applyUrl: "https://example.com/j/1" }, "Jobicy");
   assert.equal(dedupeJobs([a, b]).length, 1);
+});
+
+function wwrFeed({ title = "Acme: Support Specialist", region, description = "" } = {}) {
+  const regionTag = region == null ? "" : `<region>${region}</region>`;
+  return `<rss><channel><item><title>${title}</title>${regionTag}` +
+    `<category>Customer Support</category><description>${description}</description>` +
+    `<pubDate>Tue, 15 Dec 2026 21:12:51 +0000</pubDate>` +
+    `<link>https://weworkremotely.com/remote-jobs/acme-support-specialist</link>` +
+    `</item></channel></rss>`;
+}
+
+function wwrJob(options) {
+  const [raw] = parseWeWorkRemotelyFeed(wwrFeed(options));
+  return normaliseJob(raw, "WeWorkRemotely");
+}
+
+test("weworkremotely: USA Only region is not open to Nigeria", () => {
+  const job = wwrJob({ region: "USA Only" });
+  assert.equal(job.location, "USA Only");
+  assert.equal(job.eligibility.openToNigeria, "no");
+});
+
+test("weworkremotely: UK Only and Canada Only regions are not open to Nigeria", () => {
+  assert.equal(wwrJob({ region: "UK Only" }).eligibility.openToNigeria, "no");
+  assert.equal(wwrJob({ region: "Canada Only" }).eligibility.openToNigeria, "no");
+});
+
+test("weworkremotely: Anywhere in the World region is open to Nigeria", () => {
+  const job = wwrJob({ region: "Anywhere in the World" });
+  assert.equal(job.location, "Anywhere in the World");
+  assert.equal(job.eligibility.openToNigeria, "yes");
+  assert.equal(job.scope, "worldwide");
+});
+
+test("weworkremotely: missing region is not stated, never worldwide", () => {
+  const job = wwrJob({});
+  assert.equal(job.location, "Not stated");
+  assert.equal(job.eligibility.openToNigeria, "not stated");
+});
+
+test("weworkremotely: empty and unknown regions are not assumed worldwide", () => {
+  assert.equal(wwrJob({ region: "   " }).eligibility.openToNigeria, "not stated");
+  const unknown = wwrJob({ region: "Latin America Only" });
+  assert.equal(unknown.location, "Latin America Only");
+  assert.notEqual(unknown.eligibility.openToNigeria, "yes");
+});
+
+test("weworkremotely: region whitespace and casing are normalised", () => {
+  const job = wwrJob({ region: "  usa    only " });
+  assert.equal(job.location, "usa only");
+  assert.equal(job.eligibility.openToNigeria, "no");
+});
+
+test("weworkremotely: US only in the title overrides a worldwide region", () => {
+  const job = wwrJob({
+    title: "Omni: US ONLY! REMOTE- Customer Service!",
+    region: "Anywhere in the World",
+  });
+  assert.equal(job.location, "USA Only");
+  assert.equal(job.eligibility.openToNigeria, "no");
+});
+
+test("weworkremotely: description copy cannot override a restricted region", () => {
+  const job = wwrJob({
+    region: "USA Only",
+    description: "Join our global team working anywhere in the world.",
+  });
+  assert.equal(job.eligibility.openToNigeria, "no");
+});
+
+test("weworkremotely: ordinary wording in the title is not a restriction", () => {
+  const job = wwrJob({
+    title: "Acme: Tell us only your best work, Support Specialist",
+    region: "Anywhere in the World",
+  });
+  assert.equal(job.eligibility.openToNigeria, "yes");
 });
