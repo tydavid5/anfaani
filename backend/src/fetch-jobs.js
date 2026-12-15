@@ -120,25 +120,56 @@ async function fetchRemotive() {
   }));
 }
 
-async function fetchWeWorkRemotely() {
-  const xml = await fetchText("https://weworkremotely.com/remote-jobs.rss");
+// WeWorkRemotely states who may apply in the RSS region tag, with values
+// like "Anywhere in the World", "USA Only" and "UK Only". That tag is the
+// source of truth for location and eligibility. A missing or unknown
+// region is "Not stated", never worldwide: claiming a job is open to
+// Nigeria needs the feed to actually say so. The one override is an
+// explicit restriction in the title itself, such as "US ONLY!", because
+// the feed does carry those under a worldwide region, and the title is
+// the more specific statement.
+function weWorkRemotelyLocation(title, region) {
+  const stated = (region || "").replace(/\s+/g, " ").trim();
+  // Abbreviations must be uppercase in the title, so ordinary wording
+  // like "tell us only" never reads as a restriction.
+  const titleRestriction =
+    title.match(/\b(US|USA|U\.S\.A?\.|UK)\s+[Oo][Nn][Ll][Yy]\b/) ||
+    title.match(/\b(united states|united kingdom)\s+only\b/i);
+  const worldwide = /anywhere|worldwide|global/i.test(stated);
+  if (titleRestriction && (!stated || worldwide)) {
+    return /uk|united kingdom/i.test(titleRestriction[1]) ? "UK Only" : "USA Only";
+  }
+  return stated || "Not stated";
+}
+
+export function parseWeWorkRemotelyFeed(xml) {
   const items = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
   return items.map((item) => {
     const title = rssTag(item, "title");
     // WWR titles are "Company: Role" in many feeds.
     const split = title.indexOf(":");
+    const role = split > 0 ? title.slice(split + 1).trim() : title;
+    const location = weWorkRemotelyLocation(role, rssTag(item, "region"));
     return {
-      title: split > 0 ? title.slice(split + 1).trim() : title,
+      title: role,
       company: split > 0 ? title.slice(0, split).trim() : "Not stated",
-      location: "Worldwide",
+      location,
       workMode: "Remote",
       tags: [rssTag(item, "category")].filter(Boolean),
       salary: null,
       postedDate: rssTag(item, "pubDate"),
       applyUrl: rssTag(item, "link"),
-      eligibilityText: rssTag(item, "description"),
+      // Eligibility reads the stated region only. The description is
+      // marketing copy and mentions words like "global" for companies
+      // whose roles are restricted, so it must not override the region.
+      eligibilityText: location,
     };
   });
+}
+
+async function fetchWeWorkRemotely() {
+  const xml = await fetchText("https://weworkremotely.com/remote-jobs.rss");
+  return parseWeWorkRemotelyFeed(xml);
 }
 
 function readCompanies() {
