@@ -86,6 +86,47 @@ export function normaliseJob(raw, source) {
   };
 }
 
+// A listing older than this is treated as stale and dropped at fetch
+// time. 90 days is long enough for slow hiring rounds, which matter
+// for a catalogue that is still thin in many fields, and short enough
+// that a role posted years ago cannot sit in search results looking
+// live. The fetch runs four times a day, so a job crosses the line
+// within hours of reaching it, not weeks later.
+export const MAX_JOB_AGE_DAYS = 90;
+
+// A posted date a little in the future is clock skew or a timezone
+// edge and is kept. One far in the future cannot be trusted as a
+// posting date at all, and keeping it would let a listing dodge the
+// age cutoff until that date arrives, so it counts as undated.
+export const MAX_FUTURE_SKEW_DAYS = 7;
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+// Splits normalised jobs into the ones fresh enough to store and
+// counts of the ones dropped, so the fetch pipeline can log per
+// source what the cutoff removed. A job with no usable posted date
+// is dropped and counted, never kept silently: every current source
+// supplies a date, and a listing whose age cannot be shown cannot be
+// presented as a live opening. Exactly at the cutoff is kept, one
+// moment past it is dropped.
+export function filterFreshJobs(jobs, now = new Date()) {
+  const nowMs = now instanceof Date ? now.getTime() : new Date(now).getTime();
+  const fresh = [];
+  let droppedStale = 0;
+  let droppedUndated = 0;
+  for (const job of jobs) {
+    const postedMs = job?.postedDate ? new Date(job.postedDate).getTime() : NaN;
+    if (!Number.isFinite(postedMs) || postedMs - nowMs > MAX_FUTURE_SKEW_DAYS * DAY_MS) {
+      droppedUndated += 1;
+    } else if (nowMs - postedMs > MAX_JOB_AGE_DAYS * DAY_MS) {
+      droppedStale += 1;
+    } else {
+      fresh.push(job);
+    }
+  }
+  return { jobs: fresh, droppedStale, droppedUndated };
+}
+
 export function dedupeJobs(jobs) {
   const seen = new Set();
   const out = [];
