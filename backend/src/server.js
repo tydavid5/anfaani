@@ -6,6 +6,7 @@ import { createServer } from "node:http";
 import { readJobs, readData, writeData } from "./store.js";
 import { sendEmail } from "./email.js";
 import { emailConfigured } from "./email.js";
+import { fieldMatches, normalizeField } from "./fields.js";
 
 const PORT = Number(process.env.PORT || 3000);
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
@@ -40,16 +41,22 @@ function keyFor(body) {
   return null;
 }
 
-function filterJobs(jobs, query) {
+function publicJob(job) {
+  // Stored jobs can carry an old field spelling until the next fetch.
+  // Normalising on read keeps the API canonical straight away.
+  return { ...job, field: normalizeField(job.field) };
+}
+
+export function filterJobs(jobs, query) {
   const q = (query.get("q") || "").toLowerCase().trim();
-  const field = (query.get("field") || "").toLowerCase().trim();
+  const field = (query.get("field") || "").trim();
   const location = (query.get("location") || "").toLowerCase().trim();
   const mode = (query.get("mode") || "").toLowerCase().trim();
   const nigeriaOnly = query.get("nigeria_only") === "true" || query.get("nigeria_only") === "1";
 
   return jobs.filter((job) => {
     if (q && !`${job.title} ${job.company} ${job.location}`.toLowerCase().includes(q)) return false;
-    if (field && (job.field || "").toLowerCase() !== field) return false;
+    if (field && !fieldMatches(job.field, field)) return false;
     if (location && !`${job.location} ${job.scope}`.toLowerCase().includes(location)) return false;
     if (mode && (job.workMode || "").toLowerCase() !== mode) return false;
     if (nigeriaOnly && job.eligibility?.openToNigeria !== "yes") return false;
@@ -91,7 +98,7 @@ export function createHandler() {
         return sendJson(res, 200, {
           fetched_at: data.fetched_at || null,
           total: jobs.length,
-          jobs: jobs.slice(offset, offset + limit),
+          jobs: jobs.slice(offset, offset + limit).map(publicJob),
         });
       }
 
@@ -103,14 +110,20 @@ export function createHandler() {
         if (body.consent !== true) {
           return sendJson(res, 400, { ok: false, error: "consent is required" });
         }
-        if (!body.field || typeof body.field !== "string") {
-          return sendJson(res, 400, { ok: false, error: "field is required" });
+        const field = typeof body.field === "string"
+          ? normalizeField(body.field, { allowAll: true })
+          : null;
+        if (!field) {
+          return sendJson(res, 400, {
+            ok: false,
+            error: "field must be one of the 52 Anfààní fields or all",
+          });
         }
         const alerts = await readData("alerts.json", []);
         const alert = {
           id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
           email: body.email.toLowerCase(),
-          field: body.field,
+          field,
           location: body.location || "anywhere",
           mode: body.mode || "any",
           consent: true,
@@ -120,10 +133,11 @@ export function createHandler() {
         await writeData("alerts.json", alerts);
         // Welcome email, best effort. Registration succeeds even if the
         // email fails, the caller is told plainly whether it was sent.
+        const fieldLabel = alert.field === "all" ? "all 52 fields" : alert.field;
         const welcome = await sendEmail({
           to: alert.email,
           subject: "Anfààní: your job alert is on",
-          text: `You signed up for job alerts on Anfààní for ${alert.field}, location ${alert.location}, mode ${alert.mode}.\n\nWe will email you when new jobs match. You can delete this alert in the app at any time.`,
+          text: `You signed up for job alerts on Anfààní for ${fieldLabel}, location ${alert.location}, mode ${alert.mode}.\n\nWe will email you when new jobs match. You can delete this alert in the app at any time.`,
         }).catch(() => ({ sent: false, reason: "send_failed" }));
         // Honest: registration is stored, no email is sent here. Real
         // emails only go out via src/send-alerts.js when a Resend key is set.
@@ -171,7 +185,7 @@ export function createHandler() {
         const saved = await readData("saved.json", {});
         const ids = saved[key] || [];
         const data = readJobs();
-        const jobs = (data.jobs || []).filter((j) => ids.includes(j.id));
+        const jobs = (data.jobs || []).filter((j) => ids.includes(j.id)).map(publicJob);
         return sendJson(res, 200, { ok: true, key, job_ids: ids, jobs });
       }
 

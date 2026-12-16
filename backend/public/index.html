@@ -2228,7 +2228,7 @@ function liveFinish(job){
   var e = liveEligibility(job.loc, job.regionIsScope);
   job.ng = e.ng; job.scopeLabel = e.scope; job.kind = e.kind;
   job.tz = liveTZ(job.loc, e.kind);
-  job.catGuess = findFieldForQuery(job.title + " " + (job.tags || []).join(" "));
+  job.catGuess = ALL_CATS.indexOf(job.field) >= 0 ? job.field : findFieldForQuery(job.title + " " + (job.tags || []).join(" "));
   job.dateMs = job.dateMs || null;
   return job;
 }
@@ -2298,7 +2298,7 @@ function normAnfaaniAPI(it){
   return liveFinish({
     source: it.source || "Anfààní API", sourceHome: it.applyUrl,
     title: it.title, company: it.company || "Company not stated",
-    loc: it.location || "", mode: it.workMode || "Remote",
+    loc: it.location || "", mode: it.workMode || "Remote", field: it.field || null,
     type: "", tags: [], url: it.applyUrl,
     dateMs: it.postedDate ? Date.parse(it.postedDate) : null,
     sal: sal, excerpt: "", regionIsScope: true
