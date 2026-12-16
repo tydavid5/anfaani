@@ -9,7 +9,8 @@ import { emailConfigured } from "./email.js";
 
 const PORT = Number(process.env.PORT || 3000);
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-const REPORT_REASONS = ["scam", "asks for payment", "wrong location", "dead link", "wrong details", "other"];
+export const REPORT_REASONS = ["scam", "asks for payment", "wrong location", "dead link", "wrong details", "other"];
+const REPORT_LISTING_TYPES = ["job", "scholarship"];
 
 function sendJson(res, status, value) {
   const body = JSON.stringify(value);
@@ -136,18 +137,27 @@ export function createHandler() {
 
       if (req.method === "POST" && path === "/api/reports") {
         const body = await readBody(req);
-        if (!body.job_id || typeof body.job_id !== "string") {
+        if (!body.job_id || typeof body.job_id !== "string" || !body.job_id.trim()) {
           return sendJson(res, 400, { ok: false, error: "job_id is required" });
+        }
+        if (body.job_id.trim().length > 2048) {
+          return sendJson(res, 400, { ok: false, error: "job_id is too long" });
         }
         if (!REPORT_REASONS.includes(body.reason)) {
           return sendJson(res, 400, { ok: false, error: `reason must be one of: ${REPORT_REASONS.join(", ")}` });
         }
+        if (body.listing_type != null && !REPORT_LISTING_TYPES.includes(body.listing_type)) {
+          return sendJson(res, 400, { ok: false, error: "listing_type must be job or scholarship" });
+        }
         const reports = await readData("reports.json", []);
         const report = {
           id: `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-          job_id: body.job_id,
+          job_id: body.job_id.trim(),
           reason: body.reason,
           note: typeof body.note === "string" ? body.note.slice(0, 1000) : "",
+          listing_type: body.listing_type || "job",
+          title: typeof body.title === "string" ? body.title.slice(0, 300) : "",
+          org: typeof body.org === "string" ? body.org.slice(0, 300) : "",
           created_at: new Date().toISOString(),
         };
         reports.push(report);

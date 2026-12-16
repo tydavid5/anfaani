@@ -148,6 +148,7 @@
   #reportForm select,#reportForm textarea{width:100%;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);padding:10px 12px;font:inherit;font-size:15px}
   #reportForm textarea{resize:vertical}
   .report-fine{font-size:13px;color:var(--ink3);margin:10px 0 0}
+  .report-error{font-size:13.5px;color:#B42318;margin:12px 0 0;font-weight:650}
   .report-done-icon{width:46px;height:46px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:flex;align-items:center;justify-content:center;margin:6px 0 12px}
   @media (prefers-color-scheme: dark){.report-done-icon{color:#A5B4FC}}
   /* LIVE JOBS */
@@ -833,26 +834,27 @@
         <label class="report-label" for="reportReason">What is wrong with this listing?</label>
         <select id="reportReason" required>
           <option value="">Choose a reason…</option>
-          <option>Scam or fake listing</option>
-          <option>Asks for payment</option>
-          <option>Wrong location</option>
-          <option>Dead link or listing closed</option>
-          <option>Wrong salary, funding or details</option>
-          <option>Something else</option>
+          <option value="scam">Scam or fake listing</option>
+          <option value="asks for payment">Asks for payment</option>
+          <option value="wrong location">Wrong location</option>
+          <option value="dead link">Dead link or listing closed</option>
+          <option value="wrong details">Wrong salary, funding or details</option>
+          <option value="other">Something else</option>
         </select>
         <label class="report-label" for="reportNote">Short note (optional)</label>
         <textarea id="reportNote" rows="3" maxlength="300" placeholder="Anything that helps the review, e.g. they asked for a payment by transfer"></textarea>
         <p class="report-fine">No account needed to report. If this listing asks for payment, do not pay.</p>
+        <p class="report-error" id="reportError" role="alert" hidden></p>
         <div style="display:flex;gap:9px;margin-top:16px;flex-wrap:wrap">
-          <button class="btn-apply" type="submit">Send report</button>
+          <button class="btn-apply" id="reportSubmit" type="submit">Send report</button>
           <button class="btn-details" type="button" data-close="reportOverlay">Cancel</button>
         </div>
       </form>
     </div>
     <div id="reportDoneView" hidden>
       <div class="report-done-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
-      <h3 style="font-size:19px;margin:0 0 6px">Report saved on this device</h3>
-      <p style="margin:0">Thank you. This listing will be reviewed. Your report was saved on this device and no account was needed. If the listing asks for payment to apply, do not pay: real employers never charge for an application.</p>
+      <h3 style="font-size:19px;margin:0 0 6px">Report received</h3>
+      <p style="margin:0">Thank you. Your report was sent and this listing will be reviewed. No account was needed. If the listing asks for payment to apply, do not pay: real employers never charge for an application.</p>
       <div style="display:flex;gap:9px;margin-top:18px;flex-wrap:wrap">
         <button class="btn-apply" type="button" data-close="reportOverlay">Done</button>
       </div>
@@ -1711,8 +1713,23 @@ function toast(msg){
 }
 
 /* ============ TRUST AND SAFETY ============ */
-var REPORTS = [];
+var REPORT_REASON_VALUES = ["scam", "asks for payment", "wrong location", "dead link", "wrong details", "other"];
 var reportTarget = null;
+var reportSubmitting = false;
+var reportView = 0;
+var activeReportView = 0;
+function setReportError(message){
+  var el = $("reportError");
+  if(!el) return;
+  el.textContent = message || "";
+  el.hidden = !message;
+}
+function syncReportSubmit(){
+  var btn = $("reportSubmit");
+  if(!btn) return;
+  btn.disabled = reportSubmitting;
+  btn.textContent = reportSubmitting ? "Sending report…" : "Send report";
+}
 function verifiedHTML(label){
   return '<span class="verified"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>' + label + '</span>';
 }
@@ -1723,6 +1740,7 @@ function payWarningHTML(kind){
   return '<div class="pay-warning"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></svg><span><b>Never pay to apply.</b> ' + tail + '</span></div>';
 }
 function openReport(type, title, org, ref){
+  reportView += 1;
   reportTarget = { type: type, title: title, org: org || "", ref: ref || "" };
   var titleEl = $("reportTitle");
   if(titleEl) titleEl.textContent = type === "scholarship" ? "Report this scholarship" : "Report this job";
@@ -1733,20 +1751,73 @@ function openReport(type, title, org, ref){
   if(dv) dv.hidden = true;
   var rs = $("reportReason"); if(rs) rs.value = "";
   var nt = $("reportNote"); if(nt) nt.value = "";
+  setReportError("");
+  syncReportSubmit();
   $("reportOverlay").classList.add("open");
   bindClose();
 }
 var reportFormEl = $("reportForm");
-if(reportFormEl) reportFormEl.addEventListener("submit", function(e){
+if(reportFormEl) reportFormEl.addEventListener("submit", async function(e){
   e.preventDefault();
+  if(reportSubmitting) return;
   var reason = $("reportReason").value;
-  if(!reason){ toast("Choose a reason for the report first."); return; }
-  REPORTS.push({ type: reportTarget ? reportTarget.type : "job", title: reportTarget ? reportTarget.title : "", org: reportTarget ? reportTarget.org : "", ref: reportTarget ? reportTarget.ref : "", reason: reason, note: $("reportNote").value.trim(), at: new Date().toISOString() });
-  var fv = $("reportFormView"), dv = $("reportDoneView");
-  if(fv) fv.hidden = true;
-  if(dv) dv.hidden = false;
-  bindClose();
-  toast("Report saved on this device. This listing will be reviewed.");
+  if(REPORT_REASON_VALUES.indexOf(reason) < 0){
+    setReportError("Choose a reason for the report first.");
+    return;
+  }
+  var target = reportTarget ? { type: reportTarget.type, title: reportTarget.title, org: reportTarget.org, ref: reportTarget.ref } : null;
+  var jobId = target && typeof target.ref === "string" ? target.ref.trim() : "";
+  if(!jobId){
+    setReportError("We could not identify this listing, so the report was not sent. Close this form and open the report again from the listing.");
+    return;
+  }
+
+  var view = reportView;
+  var note = $("reportNote").value.trim();
+  reportSubmitting = true;
+  activeReportView = view;
+  setReportError("");
+  syncReportSubmit();
+
+  var ctrl = ("AbortController" in window) ? new AbortController() : null;
+  var timer = setTimeout(function(){ if(ctrl) ctrl.abort(); }, 15000);
+  try {
+    var response = await fetch("/api/reports", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        job_id: jobId,
+        reason: reason,
+        note: note,
+        listing_type: target.type,
+        title: target.title,
+        org: target.org
+      }),
+      signal: ctrl ? ctrl.signal : undefined
+    });
+    var data = await response.json().catch(function(){ return null; });
+    if(!response.ok || !data || data.ok !== true) throw new Error("Report was not accepted");
+
+    if(view === reportView){
+      var fv = $("reportFormView"), dv = $("reportDoneView");
+      if(fv) fv.hidden = true;
+      if(dv) dv.hidden = false;
+      bindClose();
+    }
+    toast("Report received. This listing will be reviewed.");
+  } catch(err) {
+    if(view === reportView){
+      setReportError("Your report was not sent. Check your connection and try again.");
+    }
+    toast("Your report was not sent. Please try again.");
+  } finally {
+    clearTimeout(timer);
+    if(activeReportView === view){
+      reportSubmitting = false;
+      activeReportView = 0;
+      syncReportSubmit();
+    }
+  }
 });
 
 /* Init selects */
