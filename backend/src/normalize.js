@@ -32,8 +32,25 @@ function cleanSalary(min, max, currency) {
 }
 
 function toIsoDate(value) {
-  if (!value) return null;
-  const date = new Date(value);
+  if (value == null || value === "") return null;
+
+  let timestamp = value;
+  if (typeof value === "string" && /^-?\d+(?:\.\d+)?$/.test(value.trim())) {
+    timestamp = Number(value);
+  }
+
+  if (typeof timestamp === "number") {
+    if (!Number.isFinite(timestamp) || timestamp <= 0) return null;
+    // Arbeitnow sends Unix seconds, while Date expects milliseconds.
+    // Current millisecond timestamps are far above this threshold, so
+    // converting only smaller numeric values cannot misread a modern
+    // millisecond timestamp from another source.
+    if (timestamp < 100_000_000_000) timestamp *= 1000;
+  } else if (typeof timestamp !== "string") {
+    return null;
+  }
+
+  const date = new Date(timestamp);
   return Number.isNaN(date.getTime()) ? null : date.toISOString();
 }
 

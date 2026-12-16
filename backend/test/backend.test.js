@@ -67,6 +67,53 @@ test("dedupeJobs: same apply URL counted once", () => {
   assert.equal(dedupeJobs([a, b]).length, 1);
 });
 
+function jobWithPostedDate(postedDate) {
+  return normaliseJob(
+    {
+      title: "Support Specialist",
+      company: "Acme",
+      location: "Berlin",
+      postedDate,
+      applyUrl: "https://example.com/j/date",
+    },
+    "Arbeitnow",
+  );
+}
+
+test("postedDate: Arbeitnow Unix seconds become the correct ISO date", () => {
+  assert.equal(jobWithPostedDate(1797371726).postedDate, "2026-12-15T21:55:26.000Z");
+});
+
+test("postedDate: numeric strings in Unix seconds are handled the same way", () => {
+  assert.equal(jobWithPostedDate("1797371726").postedDate, "2026-12-15T21:55:26.000Z");
+});
+
+test("postedDate: millisecond timestamps are not converted again", () => {
+  assert.equal(jobWithPostedDate(1797371726000).postedDate, "2026-12-15T21:55:26.000Z");
+});
+
+test("postedDate: existing ISO and RSS date strings still work", () => {
+  assert.equal(
+    jobWithPostedDate("2026-12-15T21:55:26.000Z").postedDate,
+    "2026-12-15T21:55:26.000Z",
+  );
+  assert.equal(
+    jobWithPostedDate("Tue, 15 Dec 2026 21:55:26 +0000").postedDate,
+    "2026-12-15T21:55:26.000Z",
+  );
+});
+
+test("postedDate: missing, zero, and invalid values stay null", () => {
+  assert.equal(jobWithPostedDate(undefined).postedDate, null);
+  assert.equal(jobWithPostedDate(null).postedDate, null);
+  assert.equal(jobWithPostedDate(0).postedDate, null);
+  assert.equal(jobWithPostedDate("not a date").postedDate, null);
+});
+
+test("postedDate: a future source date is preserved, not silently rewritten", () => {
+  assert.equal(jobWithPostedDate(1893456000).postedDate, "2030-01-01T00:00:00.000Z");
+});
+
 function wwrFeed({ title = "Acme: Support Specialist", region, description = "" } = {}) {
   const regionTag = region == null ? "" : `<region>${region}</region>`;
   return `<rss><channel><item><title>${title}</title>${regionTag}` +
