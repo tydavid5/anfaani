@@ -27,8 +27,8 @@ test("eligibility: unspecified location is not stated", () => {
   assert.equal(e.openToNigeria, "not stated");
 });
 
-test("field inference: nursing title maps to Nursing and midwifery", () => {
-  assert.equal(inferField("Registered Nurse, ICU"), "Nursing and midwifery");
+test("field inference: nursing title maps to Nursing and Midwifery", () => {
+  assert.equal(inferField("Registered Nurse, ICU"), "Nursing and Midwifery");
 });
 
 test("field inference: unknown title maps to null", () => {
