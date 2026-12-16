@@ -41,10 +41,22 @@ function keyFor(body) {
   return null;
 }
 
+// Stored source names are compact adapter names. The API serves the
+// display name so source labels match what a reader sees on the card
+// and in the source counts, with no second mapping in the browser.
+const SOURCE_LABELS = {
+  RemoteOK: "Remote OK",
+  WeWorkRemotely: "We Work Remotely",
+};
+
+export function normalizeSourceName(source) {
+  return SOURCE_LABELS[source] || source || "Anfààní API";
+}
+
 function publicJob(job) {
   // Stored jobs can carry an old field spelling until the next fetch.
   // Normalising on read keeps the API canonical straight away.
-  return { ...job, field: normalizeField(job.field) };
+  return { ...job, field: normalizeField(job.field), source: normalizeSourceName(job.source) };
 }
 
 export function filterJobs(jobs, query) {
@@ -55,7 +67,7 @@ export function filterJobs(jobs, query) {
   const nigeriaOnly = query.get("nigeria_only") === "true" || query.get("nigeria_only") === "1";
 
   return jobs.filter((job) => {
-    if (q && !`${job.title} ${job.company} ${job.location}`.toLowerCase().includes(q)) return false;
+    if (q && !`${job.title} ${job.company} ${job.location} ${normalizeField(job.field) || ""} ${normalizeSourceName(job.source)}`.toLowerCase().includes(q)) return false;
     if (field && !fieldMatches(job.field, field)) return false;
     if (location && !`${job.location} ${job.scope}`.toLowerCase().includes(location)) return false;
     if (mode && (job.workMode || "").toLowerCase() !== mode) return false;
