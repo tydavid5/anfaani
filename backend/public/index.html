@@ -599,7 +599,7 @@
           <span class="live-updated" id="liveUpdated"></span>
           <button type="button" class="btn-ghost" id="liveRefresh">Refresh live jobs</button>
         </div>
-        <p class="live-note"><b>Live feed note:</b> the jobs in this section are fetched live in your browser, as this page loads, from <b>Remote OK</b>, <b>Arbeitnow</b>, <b>Jobicy</b> and <b>We Work Remotely</b>. They are real open listings, not samples. Salary is shown only where the employer states it, never guessed, and you always apply on the original site: every card names its source and links back to the original listing. Fetched jobs are cached in your browser for a short while so a reload is fast. If one feed is down, the others and the sample listings below still show.</p>
+        <p class="live-note"><b>Live feed note:</b> the jobs in this section come from the Anfààní catalogue, refreshed on a schedule from <b>Remote OK</b>, <b>Arbeitnow</b>, <b>Jobicy</b>, <b>We Work Remotely</b> and <b>Remotive</b>. Search and filters cover the whole catalogue, and the line above shows when it was last refreshed. They are real open listings, not samples. Salary is shown only where the employer states it, never guessed, and you always apply on the original site: every card names its source and links back to the original listing.</p>
         <div class="live-status" id="liveStatus" role="status" aria-live="polite"></div>
         <div class="live-list" id="liveJobList"></div>
         <div id="liveMoreWrap"></div>
@@ -762,7 +762,7 @@
 
 <footer>
   <div class="wrap">
-    <span><b class="sora" style="color:var(--ink)">Anfààní</b> · Prototype v0 for feedback testing. Scholarships and the main job list are sample listings, labelled Sample. The Live jobs section is fetched live from Remote OK, Arbeitnow, Jobicy and We Work Remotely, and every live card links back to the original listing.</span>
+    <span><b class="sora" style="color:var(--ink)">Anfààní</b> · Prototype v0 for feedback testing. Scholarships and the main job list are sample listings, labelled Sample. The Live jobs section comes from the Anfààní catalogue, refreshed on a schedule from Remote OK, Arbeitnow, Jobicy, We Work Remotely and Remotive, and every live card links back to the original listing.</span>
     <span>Nigeria first · Global by design · 52 fields · Jobs + Scholarships</span>
   </div>
 </footer>
@@ -2141,28 +2141,24 @@ $("cvCopy").addEventListener("click", function(){
 });
 
 /* ============ LIVE JOBS FEED ============
-   Real open listings fetched in the browser at page load from free,
-   keyless public feeds: Remote OK, Arbeitnow, Jobicy, and We Work
-   Remotely (RSS, attempted direct then via a read-only CORS relay).
-   No paid API, no API key, and nothing is invented: a job only appears
-   if a feed returned it, with a link whose host matches its source.
-   Salary renders only when the feed carries one. Fetched jobs are
-   cached in sessionStorage (public listing data only, 15 minutes) so
-   a reload is fast; a failed feed never blocks the others or the
-   sample listings. */
-var LIVEJOBS = { jobs: [], loading: false, loaded: false, failed: false, fromCache: false, updatedAt: null, sources: {}, saved: {}, show: 9, lastKey: null };
+   One data path: the Anfààní API catalogue, paged through in full so
+   search and filters cover every job the backend holds, not a slice.
+   The backend fetches Remote OK, Arbeitnow, Jobicy, We Work Remotely
+   and Remotive on a schedule and stamps the catalogue with fetched_at;
+   the page shows that real time and warns when the copy is stale.
+   Nothing is invented: a job only appears if the catalogue holds it,
+   salary renders only when the source stated one, and eligibility
+   comes from the backend reading, never re-guessed in the browser.
+   The loaded catalogue is cached in sessionStorage (public listing
+   data only, 15 minutes) so a reload is fast. */
+var LIVEJOBS = { jobs: [], loading: false, loaded: false, failed: false, partial: false, fromCache: false, fetchedAt: null, total: 0, sources: {}, saved: {}, show: 9, lastKey: null };
 if(window.__savedLive){ window.__savedLive.forEach(function(j){ if(j && j.url) LIVEJOBS.saved[j.url] = j; }); }
-var LIVE_SOURCES = ["Anfààní API", "Remote OK", "Arbeitnow", "Jobicy", "We Work Remotely"];
-var LIVE_CACHE_KEY = "anfaani-live-jobs-v1";
+var LIVE_KNOWN_SOURCES = ["Remote OK", "Arbeitnow", "Jobicy", "We Work Remotely", "Remotive"];
+var LIVE_CACHE_KEY = "anfaani-live-jobs-v2";
 var LIVE_CACHE_TTL = 15 * 60 * 1000;
-var LIVE_PER_SOURCE = 40;
+var LIVE_PAGE_SIZE = 200;
+var LIVE_STALE_MS = 12 * 60 * 60 * 1000;
 
-function liveDecodeEntities(s){
-  if(!s) return "";
-  var ta = document.createElement("textarea");
-  ta.innerHTML = String(s).replace(/<[^>]*>/g, " ");
-  return ta.value.replace(/\s+/g, " ").trim();
-}
 function liveDays(j){
   if(!j.dateMs) return null;
   var d = Math.floor((Date.now() - j.dateMs) / 86400000);
@@ -2186,123 +2182,27 @@ function liveGeoKind(loc){
   if(/asia|apac|india|singapore|japan|philippines|indonesia|vietnam/.test(t)) return "asia";
   return "unknown";
 }
-/* Eligibility is read from what the source states, never assumed.
-   regionIsScope feeds (Remote OK location, Jobicy geo, We Work Remotely
-   region) name the hiring region, so any named region that is not
-   worldwide / Africa / Nigeria means the listing is restricted to it.
-   Arbeitnow names a workplace city instead, so eligibility there is
-   "not stated" unless the listing itself says worldwide or Africa. */
-function liveEligibility(loc, regionIsScope){
-  var kind = liveGeoKind(loc);
-  if(kind === "global") return { ng: true, scope: "Worldwide", kind: kind };
-  if(kind === "nigeria") return { ng: true, scope: "Nigeria", kind: kind };
-  if(kind === "africa") return { ng: true, scope: /emea/i.test(loc || "") ? "EMEA, includes Africa" : "Africa", kind: kind };
-  if(regionIsScope && loc && String(loc).trim()) return { ng: false, scope: String(loc).trim(), kind: kind };
-  return { ng: null, scope: "", kind: kind };
-}
-/* Timezone overlap with WAT (UTC+1) is only stated where the named
-   region is narrow enough for it to be a fact: Nigeria is WAT itself,
-   mainland Europe and the UK sit within an hour of WAT, and Africa
-   spans WAT to EAT. Wider or unstated regions say so plainly. */
-function liveTZ(loc, kind){
-  if(kind === "nigeria") return 8;
-  if(kind === "africa") return 6;
-  if(kind === "europe") return 7;
-  return null;
-}
-function liveTypeNorm(raw){
-  var t = (raw || "").toLowerCase();
-  if(!t) return "";
-  if(t.indexOf("full") >= 0) return "Full time";
-  if(t.indexOf("part") >= 0) return "Part time";
-  if(t.indexOf("contract") >= 0 || t.indexOf("freelance") >= 0) return "Contract";
-  if(t.indexOf("intern") >= 0) return "Internship";
-  return "";
-}
-function liveUrlOk(url, host){
-  if(!url || typeof url !== "string") return false;
-  if(url.indexOf("https://") !== 0) return false;
-  return url.toLowerCase().indexOf(host) >= 0;
-}
-function liveFinish(job){
-  var e = liveEligibility(job.loc, job.regionIsScope);
-  job.ng = e.ng; job.scopeLabel = e.scope; job.kind = e.kind;
-  job.tz = liveTZ(job.loc, e.kind);
-  job.catGuess = ALL_CATS.indexOf(job.field) >= 0 ? job.field : findFieldForQuery(job.title + " " + (job.tags || []).join(" "));
-  job.dateMs = job.dateMs || null;
-  return job;
-}
-function normRemoteOK(it){
-  if(!it || !it.position || !liveUrlOk(it.url, "remoteok.com")) return null;
-  var sal = null;
-  var mn = parseInt(it.salary_min, 10) || 0, mx = parseInt(it.salary_max, 10) || 0;
-  if(mn > 0 || mx > 0) sal = { min: mn, max: mx, cur: "USD" };
-  return liveFinish({
-    source: "Remote OK", sourceHome: "https://remoteok.com/",
-    title: liveDecodeEntities(it.position), company: liveDecodeEntities(it.company || "Company not stated"),
-    loc: liveDecodeEntities(it.location || ""), mode: "Remote", type: "",
-    tags: (it.tags || []).slice(0, 4), url: it.url,
-    dateMs: it.date ? Date.parse(it.date) : (it.epoch ? it.epoch * 1000 : null),
-    sal: sal, excerpt: "", regionIsScope: true
-  });
-}
-function normArbeitnow(it){
-  if(!it || !it.title || !liveUrlOk(it.url, "arbeitnow.com")) return null;
-  return liveFinish({
-    source: "Arbeitnow", sourceHome: "https://www.arbeitnow.com/",
-    title: liveDecodeEntities(it.title), company: liveDecodeEntities(it.company_name || "Company not stated"),
-    loc: liveDecodeEntities(it.location || ""), mode: it.remote ? "Remote" : "On site",
-    type: liveTypeNorm((it.job_types && it.job_types[0]) || ""),
-    tags: (it.tags || []).slice(0, 4), url: it.url,
-    dateMs: it.created_at ? it.created_at * 1000 : null,
-    sal: null, excerpt: "", regionIsScope: false
-  });
-}
-function normJobicy(it){
-  if(!it || !it.jobTitle || !liveUrlOk(it.url, "jobicy.com")) return null;
-  var sal = null;
-  var mn = parseInt(it.salaryMin, 10) || 0, mx = parseInt(it.salaryMax, 10) || 0;
-  if(mn > 0 || mx > 0) sal = { min: mn, max: mx, cur: it.salaryCurrency || "USD" };
-  return liveFinish({
-    source: "Jobicy", sourceHome: "https://jobicy.com/",
-    title: liveDecodeEntities(it.jobTitle), company: liveDecodeEntities(it.companyName || "Company not stated"),
-    loc: liveDecodeEntities(it.jobGeo || ""), mode: "Remote",
-    type: liveTypeNorm((it.jobType && it.jobType[0]) || ""),
-    tags: (it.jobIndustry || []).slice(0, 4), url: it.url,
-    dateMs: it.pubDate ? Date.parse(it.pubDate) : null,
-    sal: sal, excerpt: liveDecodeEntities(it.jobExcerpt || "").slice(0, 220), regionIsScope: true
-  });
-}
-function normWWR(item){
-  function txt(tag){ var el = item.getElementsByTagName(tag)[0]; return el ? liveDecodeEntities(el.textContent || "") : ""; }
-  var linkEl = item.getElementsByTagName("link")[0];
-  var url = linkEl ? (linkEl.textContent || "").trim() : "";
-  var rawTitle = txt("title");
-  if(!rawTitle || !liveUrlOk(url, "weworkremotely.com")) return null;
-  var company = "Company not stated", title = rawTitle;
-  var cut = rawTitle.indexOf(": ");
-  if(cut > 0){ company = rawTitle.slice(0, cut); title = rawTitle.slice(cut + 2); }
-  var cat = txt("category");
-  return liveFinish({
-    source: "We Work Remotely", sourceHome: "https://weworkremotely.com/",
-    title: title, company: company, loc: txt("region"), mode: "Remote", type: "",
-    tags: cat ? [cat] : [], url: url,
-    dateMs: txt("pubDate") ? Date.parse(txt("pubDate")) : null,
-    sal: null, excerpt: "", regionIsScope: true
-  });
-}
 function normAnfaaniAPI(it){
   if(!it || !it.title || !it.applyUrl) return null;
   var sal = null;
   if(it.salary && (it.salary.min || it.salary.max)) sal = { min: it.salary.min || 0, max: it.salary.max || 0, cur: it.salary.currency || "USD" };
-  return liveFinish({
+  var elig = it.eligibility || {};
+  var loc = it.location || "";
+  var job = {
     source: it.source || "Anfààní API", sourceHome: it.applyUrl,
     title: it.title, company: it.company || "Company not stated",
-    loc: it.location || "", mode: it.workMode || "Remote", field: it.field || null,
+    loc: loc, mode: it.workMode || "Remote", field: it.field || null,
     type: "", tags: [], url: it.applyUrl,
     dateMs: it.postedDate ? Date.parse(it.postedDate) : null,
-    sal: sal, excerpt: "", regionIsScope: true
-  });
+    sal: sal, excerpt: ""
+  };
+  job.ng = elig.openToNigeria === "yes" ? true : (elig.openToNigeria === "no" ? false : null);
+  job.scopeLabel = job.ng === true && it.scope === "worldwide" ? "Worldwide" : (loc && loc !== "Not stated" ? loc : "");
+  job.kind = liveGeoKind(loc);
+  job.tz = (elig.timezoneOverlapWAT === null || elig.timezoneOverlapWAT === undefined) ? null : elig.timezoneOverlapWAT;
+  job.catGuess = ALL_CATS.indexOf(job.field) >= 0 ? job.field : findFieldForQuery(job.title);
+  job.dateMs = job.dateMs || null;
+  return job;
 }
 function fetchWithTimeout(url, ms, asText){
   var ctrl = ("AbortController" in window) ? new AbortController() : null;
@@ -2313,58 +2213,14 @@ function fetchWithTimeout(url, ms, asText){
     return asText ? r.text() : r.json();
   }).then(function(v){ clearTimeout(timer); return v; }, function(err){ clearTimeout(timer); throw err; });
 }
-function fetchLiveSource(name){
-  if(name === "Anfààní API"){
-    return fetchWithTimeout("/api/jobs?limit=100", 14000, false).then(function(data){
-      var arr = (data && data.jobs) || [];
-      var out = [];
-      arr.forEach(function(it){ var j = normAnfaaniAPI(it); if(j) out.push(j); });
-      return out.slice(0, 100);
-    });
-  }
-  if(name === "Remote OK"){
-    return fetchWithTimeout("https://remoteok.com/api", 14000, false).then(function(data){
-      var arr = Array.isArray(data) ? data : [];
-      var out = [];
-      arr.forEach(function(it){ var j = normRemoteOK(it); if(j) out.push(j); });
-      return out.slice(0, LIVE_PER_SOURCE);
-    });
-  }
-  if(name === "Arbeitnow"){
-    return fetchWithTimeout("https://www.arbeitnow.com/api/job-board-api", 14000, false).then(function(data){
-      var arr = (data && data.data) || [];
-      var out = [];
-      arr.forEach(function(it){ var j = normArbeitnow(it); if(j) out.push(j); });
-      return out.slice(0, LIVE_PER_SOURCE);
-    });
-  }
-  if(name === "Jobicy"){
-    return fetchWithTimeout("https://jobicy.com/api/v2/remote-jobs?count=40", 14000, false).then(function(data){
-      var arr = (data && data.jobs) || [];
-      var out = [];
-      arr.forEach(function(it){ var j = normJobicy(it); if(j) out.push(j); });
-      return out.slice(0, LIVE_PER_SOURCE);
-    });
-  }
-  /* We Work Remotely publishes RSS with no CORS header, so a direct
-     browser fetch usually fails; fall back to a read-only relay. If
-     both fail, the source is simply marked unavailable. */
-  var rss = "https://weworkremotely.com/remote-jobs.rss";
-  var parse = function(xmlText){
-    var doc = new DOMParser().parseFromString(xmlText, "text/xml");
-    var items = doc.getElementsByTagName("item");
-    var out = [];
-    for(var i = 0; i < items.length && out.length < LIVE_PER_SOURCE; i++){ var j = normWWR(items[i]); if(j) out.push(j); }
-    if(!out.length) throw new Error("No items parsed");
-    return out;
-  };
-  return fetchWithTimeout(rss, 12000, true).then(parse, function(){
-    return fetchWithTimeout("https://api.allorigins.win/raw?url=" + encodeURIComponent(rss), 14000, true).then(parse);
-  });
+function liveSourceCounts(jobs){
+  var counts = {};
+  jobs.forEach(function(j){ counts[j.source] = (counts[j.source] || 0) + 1; });
+  return counts;
 }
 function liveCacheSave(){
   try {
-    sessionStorage.setItem(LIVE_CACHE_KEY, JSON.stringify({ ts: Date.now(), jobs: LIVEJOBS.jobs }));
+    sessionStorage.setItem(LIVE_CACHE_KEY, JSON.stringify({ ts: Date.now(), jobs: LIVEJOBS.jobs, fetchedAt: LIVEJOBS.fetchedAt, total: LIVEJOBS.total, partial: LIVEJOBS.partial }));
   } catch(e){ /* cache is a speed-up only; storage may be unavailable */ }
 }
 function liveCacheLoad(){
@@ -2377,11 +2233,10 @@ function liveCacheLoad(){
     LIVEJOBS.jobs = c.jobs;
     LIVEJOBS.loaded = true;
     LIVEJOBS.fromCache = true;
-    LIVEJOBS.updatedAt = c.ts;
-    LIVE_SOURCES.forEach(function(s){
-      var n = c.jobs.filter(function(j){ return j.source === s; }).length;
-      LIVEJOBS.sources[s] = n ? { ok: true, count: n } : { ok: false, count: 0 };
-    });
+    LIVEJOBS.fetchedAt = c.fetchedAt || null;
+    LIVEJOBS.total = c.total || c.jobs.length;
+    LIVEJOBS.partial = !!c.partial;
+    LIVEJOBS.sources = liveSourceCounts(c.jobs);
     return true;
   } catch(e){ return false; }
 }
@@ -2389,39 +2244,45 @@ function loadLiveJobs(){
   if(LIVEJOBS.loading) return;
   LIVEJOBS.loading = true;
   renderLiveJobs();
-  var jobs = [], sources = {}, anyOk = false;
-  var jobsP = LIVE_SOURCES.map(function(name){
-    return fetchLiveSource(name).then(function(list){
-      sources[name] = { ok: true, count: list.length };
-      if(list.length) anyOk = true;
-      jobs = jobs.concat(list);
-    }, function(){
-      sources[name] = { ok: false, count: 0 };
+  var jobs = [], total = 0, fetchedAt = null, partial = false;
+  function page(offset){
+    return fetchWithTimeout("/api/jobs?limit=" + LIVE_PAGE_SIZE + "&offset=" + offset, 20000, false).then(function(data){
+      var arr = (data && data.jobs) || [];
+      if(offset === 0){ total = (data && data.total) || arr.length; fetchedAt = (data && data.fetched_at) || null; }
+      arr.forEach(function(it){ var j = normAnfaaniAPI(it); if(j) jobs.push(j); });
+      if(arr.length && offset + arr.length < total) return page(offset + arr.length);
+      return null;
     });
+  }
+  page(0).then(function(){ finish(true); }, function(){
+    /* A later page failing leaves a partial catalogue. It is shown
+       as partial, never dressed up as the whole thing. */
+    if(jobs.length){ partial = true; finish(true); }
+    else finish(false);
   });
-  Promise.all(jobsP).then(function(){
+  function finish(ok){
     LIVEJOBS.loading = false;
     LIVEJOBS.loaded = true;
-    if(anyOk){
+    if(ok && jobs.length){
       var seen = {};
       jobs = jobs.filter(function(j){ if(seen[j.url]) return false; seen[j.url] = true; return true; });
       jobs.sort(function(a, b){ return (b.dateMs || 0) - (a.dateMs || 0); });
-      LIVEJOBS.jobs = jobs.slice(0, 120);
-      LIVEJOBS.sources = sources;
+      LIVEJOBS.jobs = jobs;
+      LIVEJOBS.total = total || jobs.length;
+      LIVEJOBS.partial = partial || jobs.length < LIVEJOBS.total;
+      LIVEJOBS.sources = liveSourceCounts(jobs);
       LIVEJOBS.failed = false;
       LIVEJOBS.fromCache = false;
-      LIVEJOBS.updatedAt = Date.now();
+      LIVEJOBS.fetchedAt = fetchedAt;
       liveCacheSave();
     } else if(!LIVEJOBS.jobs.length){
-      LIVEJOBS.sources = sources;
       LIVEJOBS.failed = true;
     } else {
       /* Refresh failed but a cached copy is on screen: keep it. */
-      LIVEJOBS.sources = sources;
       toast("Live refresh did not go through. Showing the copy already loaded.");
     }
     renderLiveJobs();
-  });
+  }
 }
 function liveFilterKey(){
   return JSON.stringify([state.q, state.scope, state.cat, state.searchCat, state.mode, state.type, state.sal, state.posted, state.ngOnly, state.savedOnly]);
@@ -2484,7 +2345,7 @@ function liveCardHTML(j){
   if(j.catGuess) metaTags += '<span class="tag">' + esc(j.catGuess) + '</span>';
   (j.tags || []).slice(0, 2).forEach(function(t){ metaTags += '<span class="tag">' + esc(t) + '</span>'; });
   metaTags += '<span class="tag live-src">Source: ' + esc(j.source) + '</span>';
-  if(LIVE_SOURCES.indexOf(j.source) >= 0) metaTags += verifiedHTML("Verified source");
+  if(LIVE_KNOWN_SOURCES.indexOf(j.source) >= 0) metaTags += verifiedHTML("Verified source");
   return '<article class="job">' +
     '<span class="live-flag">● Live</span>' +
     '<div class="job-top">' +
@@ -2499,7 +2360,7 @@ function liveCardHTML(j){
     '<div class="elig">' + eligPills + '</div>' +
     payWarningHTML("job") +
     '<div class="job-actions"><a class="btn-apply" href="' + esc(j.url) + '" target="_blank" rel="noopener">Apply on ' + esc(j.source) + '</a><a class="btn-details" href="' + esc(j.url) + '" target="_blank" rel="noopener" style="text-decoration:none;display:inline-flex;align-items:center">View original listing</a><button class="btn-report" data-lreport="' + esc(j.url) + '">Report this job</button></div>' +
-    '<div class="live-src-line">Live listing from <a href="' + esc(j.url) + '" target="_blank" rel="noopener">' + esc(j.source) + '</a> · fetched live, apply on the original site</div>' +
+    '<div class="live-src-line">Live listing from <a href="' + esc(j.url) + '" target="_blank" rel="noopener">' + esc(j.source) + '</a> · apply on the original site</div>' +
   '</article>';
 }
 function renderLiveJobs(){
@@ -2507,22 +2368,22 @@ function renderLiveJobs(){
   if(!listEl || typeof LIVEJOBS === "undefined") return;
   if(statEl) statEl.textContent = LIVEJOBS.jobs.length ? String(LIVEJOBS.jobs.length) : (LIVEJOBS.loading ? "…" : "0");
   if(statusEl){
-    if(LIVEJOBS.loading && !LIVEJOBS.loaded){
-      statusEl.innerHTML = '<span class="src-chip">Fetching live jobs from Remote OK, Arbeitnow, Jobicy and We Work Remotely…</span>';
+    if(LIVEJOBS.loading && !LIVEJOBS.jobs.length){
+      statusEl.innerHTML = '<span class="src-chip">Loading the full job catalogue…</span>';
     } else {
-      statusEl.innerHTML = LIVE_SOURCES.map(function(s){
-        var st = LIVEJOBS.sources[s];
-        if(LIVEJOBS.loading) return '<span class="src-chip">Refreshing ' + s + '…</span>';
-        if(!st) return '<span class="src-chip">' + s + ': waiting</span>';
-        if(st.ok) return '<span class="src-chip ok">' + s + ' · ' + st.count + ' live jobs</span>';
-        return '<span class="src-chip fail">' + s + ' · unavailable right now</span>';
-      }).join("");
+      statusEl.innerHTML = Object.keys(LIVEJOBS.sources).sort().map(function(s){
+        return '<span class="src-chip ok">' + esc(s) + ' · ' + LIVEJOBS.sources[s] + ' jobs</span>';
+      }).join("") + (LIVEJOBS.partial ? '<span class="src-chip fail">Only part of the catalogue loaded, search covers ' + LIVEJOBS.jobs.length + ' of ' + LIVEJOBS.total + ' jobs</span>' : "");
     }
   }
   if(updEl){
-    if(LIVEJOBS.updatedAt){
-      var t = new Date(LIVEJOBS.updatedAt).toLocaleTimeString("en-GB", {hour:"2-digit", minute:"2-digit"});
-      updEl.textContent = (LIVEJOBS.fromCache ? "Cached copy from " : "Updated ") + t + " · " + LIVEJOBS.jobs.length + " live jobs";
+    if(LIVEJOBS.fetchedAt){
+      var when = new Date(LIVEJOBS.fetchedAt);
+      var t = when.toLocaleDateString("en-GB", {day:"numeric", month:"short"}) + ", " + when.toLocaleTimeString("en-GB", {hour:"2-digit", minute:"2-digit"});
+      var stale = Date.now() - when.getTime() > LIVE_STALE_MS;
+      updEl.textContent = "Catalogue updated " + t + " · " + LIVEJOBS.jobs.length + " live jobs" + (stale ? " · this copy is over 12 hours old, some listings may have closed" : "");
+    } else if(LIVEJOBS.jobs.length){
+      updEl.textContent = LIVEJOBS.jobs.length + " live jobs · update time not stated";
     } else updEl.textContent = "";
   }
   var key = liveFilterKey();
@@ -2533,7 +2394,7 @@ function renderLiveJobs(){
     return;
   }
   if(LIVEJOBS.failed && !LIVEJOBS.jobs.length){
-    listEl.innerHTML = '<div class="live-msg">The live feeds could not be reached from this browser just now, so no live jobs are shown rather than anything made up. The sample listings below still work as normal. You can try again with Refresh live jobs.</div>';
+    listEl.innerHTML = '<div class="live-msg">The job catalogue could not be reached just now, so no live jobs are shown rather than anything made up. The sample listings below still work as normal. You can try again with Refresh live jobs.</div>';
     if(moreEl) moreEl.innerHTML = "";
     return;
   }
