@@ -8,7 +8,7 @@
 import { readFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { normaliseJob, dedupeJobs, cleanSalary } from "./normalize.js";
+import { normaliseJob, dedupeJobs, cleanSalary, filterFreshJobs } from "./normalize.js";
 import { readJobs, writeJson, dataPath } from "./store.js";
 
 const USER_AGENT = "Anfaani-Job-Fetcher/0.1 (+https://anfaani.example; contact: jobs@anfaani.example)";
@@ -229,10 +229,24 @@ export async function runFetch() {
   for (const source of SOURCES) {
     try {
       const raw = await source.fn();
-      const jobs = raw.map((r) => normaliseJob(r, source.name)).filter(Boolean);
-      console.log(`  ${source.name}: ${jobs.length} jobs`);
+      const normalised = raw.map((r) => normaliseJob(r, source.name)).filter(Boolean);
+      // Stale and undated listings are dropped here, per source, so a
+      // feed that has gone stale shows up in the log as a source
+      // contributing nothing fresh instead of quietly padding the
+      // catalogue with old roles.
+      const { jobs, droppedStale, droppedUndated } = filterFreshJobs(normalised, fetchedAt);
+      console.log(
+        `  ${source.name}: ${jobs.length} jobs ` +
+          `(dropped ${droppedStale} stale, ${droppedUndated} undated)`,
+      );
       allJobs.push(...jobs);
-      sourceReports.push({ name: source.name, status: "ok", count: jobs.length });
+      sourceReports.push({
+        name: source.name,
+        status: "ok",
+        count: jobs.length,
+        droppedStale,
+        droppedUndated,
+      });
     } catch (err) {
       console.error(`  ${source.name}: FAILED (${err.message})`);
       sourceReports.push({ name: source.name, status: "failed", count: 0, error: err.message });
