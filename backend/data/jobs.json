@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T17:58:20.662Z",
+  "fetched_at": "2026-12-19T22:39:21.398Z",
   "total": 602,
   "sources": [
     {
@@ -47,6 +47,765 @@
   ],
   "jobs": [
     {
+      "id": "777f40bc2660b431",
+      "title": "Geschäftsführung",
+      "company": "Naturschule Deutschland e.V.",
+      "location": "Berlin",
+      "scope": "country",
+      "workMode": "Remote",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T20:47:19.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
+    },
+    {
+      "id": "94913f48d7184ee5",
+      "title": "Liveuse TikTok Shop – Bijoux (freelance, télétravail)",
+      "company": "Les Bijoux de Paloma",
+      "location": "Paris",
+      "scope": "country",
+      "workMode": "Remote",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T20:00:40.000Z",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/les-bijoux-de-paloma/liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/les-bijoux-de-paloma/liveuse-tiktok-shop-bijoux-freelance-teletravail-paris-89633",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
+    },
+    {
+      "id": "626b5c126a679efb",
+      "title": "Python Coding AI Trainer",
+      "company": "Code4AI",
+      "location": "Anywhere in the World",
+      "scope": "worldwide",
+      "workMode": "Remote",
+      "field": "Training and Vocational Skills",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T19:09:12.000Z",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/code4ai-python-coding-ai-trainer",
+      "eligibility": {
+        "openToNigeria": "yes",
+        "openToAfrica": "yes",
+        "openToWorldwide": "yes",
+        "scope": "worldwide",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.750Z"
+    },
+    {
+      "id": "826af84ef5d16ae7",
+      "title": "Digital Risk Analyst - Cybersecurity (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Lille, Upline, Nord; Paris, Paris",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Cybersecurity",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:28.000Z",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/digital-risk-analyst-cybersecurity-lille-upline-nord-paris-paris-338715",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/digital-risk-analyst-cybersecurity-lille-upline-nord-paris-paris-338715",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
+    },
+    {
+      "id": "97037f8506858fc4",
+      "title": "Digital United eCommerce - Sr Analytics Engineer (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Paris, Paris",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Data Science and Analytics",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:28.000Z",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/digital-united-ecommerce-sr-analytics-engineer-paris-paris-96483",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
+    },
+    {
+      "id": "a10ca20751794339",
+      "title": "Product Marketing Manager (PMM) - App E-com (f/m/d)",
+      "company": "Decathlontechnology",
+      "location": "Lille, Upline, Nord; Paris, Paris",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Marketing and Growth",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:28.000Z",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/product-marketing-manager-pmm-app-e-com-lille-upline-nord-paris-paris-104351",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/product-marketing-manager-pmm-app-e-com-lille-upline-nord-paris-paris-104351",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
+    },
+    {
+      "id": "1140b7fdfbe13c99",
+      "title": "Senior People Partner",
+      "company": "Hearst",
+      "location": "LONDON, Greater London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:27.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/hearst/senior-people-partner-london-greater-london-81216",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/hearst/senior-people-partner-london-greater-london-81216",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "6c864eccef63e23c",
+      "title": "Principal Digital Insights Consultant",
+      "company": "Similarweb",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:26.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/similarweb/principal-digital-insights-consultant-london-149420",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/similarweb/principal-digital-insights-consultant-london-149420",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "0e20d3b845ba3689",
+      "title": "SMB Account Executive",
+      "company": "Channel Sales Support Agent - Block",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Sales and Business Development",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:26.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/channel-sales-support-agent-block/smb-account-executive-london-477670",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/channel-sales-support-agent-block/smb-account-executive-london-477670",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "78db27d3b31bf377",
+      "title": "Senior Partner Account Manager - France",
+      "company": "Sigmacomputing",
+      "location": "Paris",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Sales and Business Development",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:24.000Z",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/sigmacomputing/senior-partner-account-manager-france-paris-480673",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/sigmacomputing/senior-partner-account-manager-france-paris-480673",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
+    },
+    {
+      "id": "3bbbb99e8fb19be1",
+      "title": "Software Engineering Manager - Core Technology",
+      "company": "Aisi",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Software Engineering",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:24.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/aisi/software-engineering-manager-core-technology-london-401144",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/aisi/software-engineering-manager-core-technology-london-401144",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "bffb3893c67560db",
+      "title": "Lead Full Stack Engineer",
+      "company": "Akersystems",
+      "location": "Remote/Home Based",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Software Engineering",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:24.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/akersystems/remote-lead-full-stack-engineer-363689",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "72a6c2e623be9046",
+      "title": "AI Engineer, Agentic Software Development",
+      "company": "mirakllabs",
+      "location": "Bordeaux",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "AI and Machine Learning",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:23.000Z",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/ai-engineer-agentic-software-development-bordeaux-466950",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/ai-engineer-agentic-software-development-bordeaux-466950",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
+    },
+    {
+      "id": "aec865df4121c395",
+      "title": "AI Engineer, Agentic Software Development",
+      "company": "mirakllabs",
+      "location": "Paris",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "AI and Machine Learning",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:23.000Z",
+      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/ai-engineer-agentic-software-development-paris-111674",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/mirakllabs/ai-engineer-agentic-software-development-paris-111674",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
+    },
+    {
+      "id": "08f0f5acbfbc03d4",
+      "title": "Principal Threat Intel Incident Commander",
+      "company": "Huntress",
+      "location": "Not stated",
+      "scope": "not stated",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:55:23.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/huntress/principal-threat-intel-incident-commander-145705",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/huntress/principal-threat-intel-incident-commander-145705",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "not stated",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "630ad9cac3a63000",
+      "title": "Senior Python Engineer, New Agentic Product",
+      "company": "Manychat",
+      "location": "Amsterdam, Netherlands",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:19.000Z",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/manychat/senior-python-engineer-new-agentic-product-amsterdam-netherlands-228149",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/manychat/senior-python-engineer-new-agentic-product-amsterdam-netherlands-228149",
+      "eligibility": {
+        "openToNigeria": "no",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": 7
+      },
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
+    },
+    {
+      "id": "e06e3b1e10bd5de0",
+      "title": "Senior People Operations Specialist",
+      "company": "Poki",
+      "location": "Amsterdam",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Human Resources and Recruiting",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:19.000Z",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/poki/senior-people-operations-specialist-amsterdam-26318",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/poki/senior-people-operations-specialist-amsterdam-26318",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
+    },
+    {
+      "id": "8fbca27dd26a8535",
+      "title": "AI Infrastructure Engineer",
+      "company": "Delos Data",
+      "location": "Cambridge",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:17.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/delos-data/ai-infrastructure-engineer-cambridge-431201",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/delos-data/ai-infrastructure-engineer-cambridge-431201",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "1386c00ffe40e0b3",
+      "title": "Senior product manager",
+      "company": "Seccl",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Product Management",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/seccl/senior-product-manager-london-222415",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/seccl/senior-product-manager-london-222415",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "499d7e3b56ef4494",
+      "title": "Site Reliability Engineer (London)",
+      "company": "Edra",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Cloud, DevOps and IT",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/edra/site-reliability-engineer-london-154633",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/edra/site-reliability-engineer-london-154633",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "b967eda36f7fcecb",
+      "title": "AI Research Engineer (London)",
+      "company": "Edra",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/edra/ai-research-engineer-london-65109",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/edra/ai-research-engineer-london-65109",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "aba2ed05c5b4fc45",
+      "title": "Head of Account Management (f/m/d)",
+      "company": "Upvest",
+      "location": "Berlin",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/upvest/head-of-account-management-berlin-52397",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/head-of-account-management-berlin-52397",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
+    },
+    {
+      "id": "7e198a3241791566",
+      "title": "Lead/ Head of Sales Europe (f/m/d)",
+      "company": "Upvest",
+      "location": "Berlin",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Sales and Business Development",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:16.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/upvest/lead-head-of-sales-europe-berlin-146132",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/upvest/lead-head-of-sales-europe-berlin-146132",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.139Z"
+    },
+    {
+      "id": "a647965ef61d883e",
+      "title": "Product Manager - London",
+      "company": "Conveo",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Product Management",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:15.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/conveo/product-manager-london-173592",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/conveo/product-manager-london-173592",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "b2379782b737db3e",
+      "title": "Product Data Scientist - London",
+      "company": "Conveo",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "AI and Machine Learning",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:15.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/conveo/product-data-scientist-london-283936",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/conveo/product-data-scientist-london-283936",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "5c85aded50aefc77",
+      "title": "Commercial Account Executive (EMEA)",
+      "company": "Optro",
+      "location": "London",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Sales and Business Development",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:15.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/optro/commercial-account-executive-emea-london-164835",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/optro/commercial-account-executive-emea-london-164835",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "eb5b803ca7fb61e5",
+      "title": "Talent & People Strategy Internship (all genders)",
+      "company": "Lio",
+      "location": "Munich Office",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:15.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lio/talent-people-strategy-internship-all-genders-munich-49549",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
+    },
+    {
+      "id": "a7e872d739ea3fec",
+      "title": "Product Manager – Autonomous Robots (m/f/d)",
+      "company": "RobCo",
+      "location": "Munich",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Product Management",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:14.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/robco/product-manager-autonomous-robots-munich-244062",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/robco/product-manager-autonomous-robots-munich-244062",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
+    },
+    {
+      "id": "3be3c605300f8770",
+      "title": "Senior Design Engineer, AEC (Data Centers)",
+      "company": "Build",
+      "location": "Remote",
+      "scope": "not stated",
+      "workMode": "Remote",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:14.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "not stated",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
+    },
+    {
+      "id": "d3ed93b8879ae6f4",
+      "title": "Senior Launch Manager (f/m/x)",
+      "company": "Lemon Markets",
+      "location": "Germany  (Hybrid)",
+      "scope": "country",
+      "workMode": "On site",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:14.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-launch-manager-berlin-294199",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/lemon-markets/senior-launch-manager-berlin-294199",
+      "eligibility": {
+        "openToNigeria": "no",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": 7
+      },
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
+    },
+    {
+      "id": "74d60bce46f8173f",
+      "title": "Clinical Implementation Manager  (m/f/d)",
+      "company": "Mindpeak",
+      "location": "Hamburg",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Medicine and Clinical Care",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:40:14.000Z",
+      "applyUrl": "https://www.arbeitnow.com/jobs/companies/mindpeak/clinical-implementation-manager-hamburg-120609",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/mindpeak/clinical-implementation-manager-hamburg-120609",
+      "eligibility": {
+        "openToNigeria": "not stated",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
+    },
+    {
+      "id": "29d084d60b02ac68",
+      "title": "Senior Bookkeeper - Beds, Bucks and Herts (Part-time, Self-employed)",
+      "company": "The Part-Time Finance People",
+      "location": "Bedford, England, United Kingdom",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Accounting and Audit",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:31:31.000Z",
+      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/the-part-time-finance-people/senior-bookkeeper-beds-bucks-and-herts-part-time-self-employed-bedford-143292",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/the-part-time-finance-people/senior-bookkeeper-beds-bucks-and-herts-part-time-self-employed-bedford-143292",
+      "eligibility": {
+        "openToNigeria": "no",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": 7
+      },
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
+    },
+    {
+      "id": "b0bac218c7bca3d7",
+      "title": "Meewerk Stage Marketing & Communicatie",
+      "company": "Heras B.V.",
+      "location": "Oirschot, Noord-Brabant, Nederland",
+      "scope": "country",
+      "workMode": "On site",
+      "field": "Marketing and Growth",
+      "fieldSource": "inferred",
+      "salary": null,
+      "postedDate": "2026-12-19T18:31:28.000Z",
+      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/heras-bv/meewerk-stage-marketing-communicatie-oirschot-389441",
+      "source": "Arbeitnow",
+      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/heras-bv/meewerk-stage-marketing-communicatie-oirschot-389441",
+      "eligibility": {
+        "openToNigeria": "no",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": 7
+      },
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
+    },
+    {
       "id": "23a62c430b8ea6b2",
       "title": "Account Executive, Logistics",
       "company": "Altanaai",
@@ -67,7 +826,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "eb7a9ae025c4eac6",
@@ -90,7 +849,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "156a3def2ce9a0e3",
@@ -113,7 +872,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "68178cf411dc121d",
@@ -136,7 +895,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "6722adf39a21b210",
@@ -159,7 +918,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "fad17254b6167f9b",
@@ -182,7 +941,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "7c43d645d3eb4941",
@@ -205,7 +964,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "05226901388b418f",
@@ -228,7 +987,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "0863c7f2286bdc53",
@@ -251,7 +1010,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "9f9e38a811b89c9d",
@@ -274,7 +1033,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "bd16372ad593c623",
@@ -297,7 +1056,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "2d71bcf47a5e0008",
@@ -320,7 +1079,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "ee97afa1227a20aa",
@@ -343,7 +1102,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "d431413d461b476f",
@@ -366,7 +1125,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "162fa892d53c9f16",
@@ -389,7 +1148,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "2ca1d315640a7a40",
@@ -412,7 +1171,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "241f06f4f4abdacb",
@@ -435,7 +1194,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "7ce4026b7ebfcbcd",
@@ -458,7 +1217,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "86c1ac7932f4446c",
@@ -481,7 +1240,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "87b1439d1aea2787",
@@ -504,7 +1263,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "4a8c03776a24e4a3",
@@ -527,7 +1286,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "50dd0a05f773a202",
@@ -550,7 +1309,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "2f8ae91061b71be2",
@@ -573,7 +1332,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "5a71344a55c8effe",
@@ -596,7 +1355,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "f4d6b9646cb92005",
@@ -619,7 +1378,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "0fe92a2fe23ffda8",
@@ -642,7 +1401,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "a4df913ceff1becc",
@@ -665,7 +1424,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "12e2b93198f8cfb6",
@@ -688,7 +1447,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "72449f83627279b0",
@@ -711,7 +1470,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "eea736ddf02a2114",
@@ -734,7 +1493,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "bae3a3f8d557ebbf",
@@ -757,7 +1516,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "c4ba708bde6eff48",
@@ -780,7 +1539,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "c69b3bbc6635b40a",
@@ -803,7 +1562,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "08d911804b5fef5e",
@@ -826,7 +1585,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "51a8894fe6374233",
@@ -849,7 +1608,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "70bbc34ec6422efc",
@@ -872,7 +1631,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "6a69b624da82efb0",
@@ -895,7 +1654,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "5145267eebf54bc8",
@@ -918,7 +1677,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "97d152d2172592d1",
@@ -941,7 +1700,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "afbc29a69eda00d2",
@@ -964,7 +1723,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "40d354bfd3d1a61a",
@@ -987,7 +1746,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "38661d89096ba19c",
@@ -1010,7 +1769,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "5134512dcd7c6d10",
@@ -1033,7 +1792,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "f1d4b5a550317e78",
@@ -1056,7 +1815,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "61b45b1a87e0df95",
@@ -1079,7 +1838,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "ba54717a0e18601d",
@@ -1102,7 +1861,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "87cc4d4ce996a9b1",
@@ -1125,7 +1884,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "d002a03729f717f1",
@@ -1148,7 +1907,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "5e572eaa9eef7a4a",
@@ -1171,7 +1930,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "9dd8842fc84d6c50",
@@ -1194,7 +1953,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "4bf4da93e6601810",
@@ -1217,7 +1976,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "c6e25e41d7a5928c",
@@ -1240,7 +1999,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "fdc4c085f2628112",
@@ -1263,7 +2022,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "f9a5f80e3d114710",
@@ -1286,7 +2045,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "37ecfeee5da9aaef",
@@ -1309,7 +2068,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "ba1124464a617b96",
@@ -1332,7 +2091,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "37b660b736010a34",
@@ -1355,7 +2114,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "8d458b35e9261391",
@@ -1378,7 +2137,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.146Z"
     },
     {
       "id": "3ed43af0d072aa99",
@@ -1401,7 +2160,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "17b0c4fa42aac76a",
@@ -1424,7 +2183,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "df23a55948b74f92",
@@ -1447,7 +2206,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "9516268dfadb5a84",
@@ -1470,7 +2229,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "d5b25756b3429f22",
@@ -1493,7 +2252,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "9aa830c4efcc7f86",
@@ -1516,7 +2275,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "c60f18979449f6df",
@@ -1539,7 +2298,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.465Z"
     },
     {
       "id": "2bb0566fbbd9e336",
@@ -1562,7 +2321,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.465Z"
     },
     {
       "id": "cf4c96aa64977a3a",
@@ -1585,7 +2344,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.465Z"
     },
     {
       "id": "ddbf1e161e3f2f64",
@@ -1608,7 +2367,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "121b28a5fad3341d",
@@ -1631,7 +2390,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "c1b654caf72bcb16",
@@ -1654,7 +2413,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "85d7557185c3bbed",
@@ -1677,7 +2436,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "aba0bd68e0ae5de8",
@@ -1700,7 +2459,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "fec5e4e246a8762f",
@@ -1723,7 +2482,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "56eddffaa5d02140",
@@ -1746,7 +2505,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "696dc6a1a362c726",
@@ -1769,7 +2528,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "2f79fe587fc5b3ce",
@@ -1792,7 +2551,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "2733a40175c65d20",
@@ -1815,7 +2574,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.539Z"
+      "fetchedAt": "2026-12-19T22:39:22.140Z"
     },
     {
       "id": "97027bf6c18523d5",
@@ -1838,7 +2597,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "4eb52ff78fe76c98",
@@ -1861,7 +2620,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "2f18c63f134f7af7",
@@ -1884,30 +2643,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
-    },
-    {
-      "id": "777f40bc2660b431",
-      "title": "Geschäftsführung",
-      "company": "Naturschule Deutschland e.V.",
-      "location": "Berlin",
-      "scope": "country",
-      "workMode": "Remote",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T12:30:45.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/naturschule-deutschland-ev/geschaftsfuhrung-berlin-336233",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "76918f78b8a1b3fc",
@@ -1930,7 +2666,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "b072bf7b4776d337",
@@ -1953,7 +2689,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "d30851ee7f9425b7",
@@ -1976,7 +2712,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "5e63a86586da9bcc",
@@ -1999,7 +2735,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "9bfd14fd82a78e77",
@@ -2022,7 +2758,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "45981d24a714284e",
@@ -2045,7 +2781,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "aff80dc923ada8bb",
@@ -2068,7 +2804,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "1d1f7bdaa36325c6",
@@ -2091,7 +2827,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "93c7c8d76a4128a1",
@@ -2114,7 +2850,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "dd8c7728ce5377e8",
@@ -2137,7 +2873,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "ee85722744463f10",
@@ -2160,7 +2896,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "a2a068eb8cc5378f",
@@ -2183,7 +2919,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.466Z"
     },
     {
       "id": "d7b21ffea2595cb7",
@@ -2206,7 +2942,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "de05c82e4d931d10",
@@ -2229,7 +2965,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "a8945862bde73017",
@@ -2252,7 +2988,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "5d861cb0938b023b",
@@ -2275,7 +3011,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "05c1d710a90f0efc",
@@ -2298,7 +3034,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "f8ead4dca00245cc",
@@ -2321,7 +3057,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "04e8250c64f9d52c",
@@ -2344,7 +3080,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "8c4012b342859c07",
@@ -2367,7 +3103,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "d70c20f5d417bc64",
@@ -2390,7 +3126,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "7738282a2d1dd9f2",
@@ -2413,7 +3149,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "9daa3b473d5e424c",
@@ -2436,7 +3172,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "2f6f51fe1a42fff3",
@@ -2459,7 +3195,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "f596457d236dbad0",
@@ -2482,7 +3218,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.240Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "8c3ff57bf43d65a4",
@@ -2505,7 +3241,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "f05a81ed66672dc9",
@@ -2528,7 +3264,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "7d17e04902e0feae",
@@ -2551,7 +3287,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "fe369d8d434120e8",
@@ -2574,7 +3310,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "d401bcb0eec4a31c",
@@ -2597,7 +3333,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "93de3fe6ddf4f3f9",
@@ -2620,7 +3356,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "dd62cf53412c528f",
@@ -2643,7 +3379,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "ce3b4ee4baeeb65b",
@@ -2666,7 +3402,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "b06387f2e3d013d2",
@@ -2689,7 +3425,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.467Z"
     },
     {
       "id": "6ba9211be48071a4",
@@ -2712,7 +3448,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "01db4a096856fddf",
@@ -2735,7 +3471,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "9e846660041da3ba",
@@ -2758,7 +3494,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "37631365959b93ad",
@@ -2781,7 +3517,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "bf1fa9700f510a4f",
@@ -2804,7 +3540,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "8e70e2de7cb4e92a",
@@ -2827,7 +3563,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "ec37cea2291016bb",
@@ -2850,7 +3586,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "7f0fbbf9af945072",
@@ -2873,7 +3609,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "c3c1acdaada9a7fd",
@@ -2896,7 +3632,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "b52751cb6027cbf7",
@@ -2919,7 +3655,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "3be22aa820be4e12",
@@ -2942,7 +3678,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "5fcc1b44542baa60",
@@ -2965,7 +3701,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "1815004af0b07493",
@@ -2988,7 +3724,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "4759afecbadb080b",
@@ -3011,7 +3747,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "ee6c6aa4f8d29032",
@@ -3034,7 +3770,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "11eb0302d5089f15",
@@ -3057,7 +3793,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "b4c5ac71f7bde8c5",
@@ -3080,7 +3816,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "a2226364d9cdcafb",
@@ -3103,7 +3839,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "c9573b07d1dd9463",
@@ -3126,7 +3862,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "cd9033c9bdd06040",
@@ -3149,7 +3885,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "11ab1dcc4ba68d14",
@@ -3172,7 +3908,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.468Z"
     },
     {
       "id": "da7d6407b9656bae",
@@ -3195,7 +3931,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "855eab7eaf483978",
@@ -3218,7 +3954,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "f38a068ad2e631d2",
@@ -3241,7 +3977,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "82e4d9d4416bfb93",
@@ -3264,7 +4000,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "952218bd2ca5b9ec",
@@ -3287,7 +4023,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "4c43f435b9c07541",
@@ -3310,7 +4046,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "34486c4b5e246cc8",
@@ -3333,7 +4069,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "a7fdfc6ad99f1f2f",
@@ -3356,7 +4092,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "bcd3a87292dfe4ac",
@@ -3379,7 +4115,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "f95c0b109e980e55",
@@ -3402,7 +4138,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "a752aa59f355217d",
@@ -3425,7 +4161,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "3f9802635bab2419",
@@ -3448,7 +4184,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "93fee4cd960d203c",
@@ -3471,7 +4207,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "4319a401d5a999ac",
@@ -3494,7 +4230,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "0df6a9de6a43dae5",
@@ -3517,7 +4253,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "eae3937c4224514e",
@@ -3540,7 +4276,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "5794a7dcdbcc3946",
@@ -3563,7 +4299,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "552c9e22c09c1105",
@@ -3586,7 +4322,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "fb91e1628010c0db",
@@ -3609,7 +4345,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "58139c13eacc3560",
@@ -3632,7 +4368,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "a9d33fa51a87304b",
@@ -3655,7 +4391,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "2139245c1803e907",
@@ -3678,7 +4414,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "78215fd29c012ab1",
@@ -3701,7 +4437,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "df1d1c7e6f61d302",
@@ -3724,7 +4460,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "7d0dc3433cb60780",
@@ -3747,7 +4483,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "85ea7f11aa05df15",
@@ -3770,7 +4506,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "52571555b08d2f2f",
@@ -3793,7 +4529,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "cfeec3e5cbbba976",
@@ -3816,7 +4552,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "0af974880bdce552",
@@ -3839,7 +4575,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "0af2bfa2d7f7aaf1",
@@ -3862,30 +4598,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "11a6a4d20423e8e6",
-      "title": "ML Engineer",
-      "company": "Epicgames",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "AI and Machine Learning",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T09:55:13.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-london-131855",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/epicgames/ml-engineer-london-131855",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "57995bfb8b1325a9",
@@ -3908,7 +4621,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.147Z"
     },
     {
       "id": "c6a27dccef4ed564",
@@ -3931,7 +4644,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "850626442e085b1b",
@@ -3954,7 +4667,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "cf903ef71f82c595",
@@ -3977,7 +4690,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "c65fa6dd16770b9b",
@@ -4000,7 +4713,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "3270500700b361f7",
@@ -4023,53 +4736,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
-    },
-    {
-      "id": "09e801e0356dc990",
-      "title": "Product Engineer, Cards",
-      "company": "Evervault",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:16.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/evervault/product-engineer-cards-london-356440",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/evervault/product-engineer-cards-london-356440",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "45d897265cb10981",
-      "title": "Senior Talent Partner - Design",
-      "company": "The Rec Hub",
-      "location": "London - Hybrid",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:16.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/the-rec-hub/senior-talent-partner-design-london-470888",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/the-rec-hub/senior-talent-partner-design-london-470888",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "04dcbae0dfb2edfe",
@@ -4092,7 +4759,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "9d66bf69c5b11d43",
@@ -4115,7 +4782,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "f01ed396c906ab07",
@@ -4138,99 +4805,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
-    },
-    {
-      "id": "5f99c61f1eab9304",
-      "title": "Senior Planner - Suffolk - Bury St Edmunds",
-      "company": "Cmr.london",
-      "location": "Suffolk",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:15.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/cmrlondon/senior-planner-suffolk-bury-st-edmunds-479487",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/cmrlondon/senior-planner-suffolk-bury-st-edmunds-479487",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "15b31a2726c5880f",
-      "title": "Growth Associate",
-      "company": "Stratos",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:15.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/stratos/growth-associate-london-106696",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/stratos/growth-associate-london-106696",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "ee454a65389bcac0",
-      "title": "Growth Director (German-speaking)",
-      "company": "Stratos",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:15.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/stratos/growth-director-german-speaking-london-258879",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/stratos/growth-director-german-speaking-london-258879",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "9c370d2fbe31263e",
-      "title": "Senior Full-Stack Engineer - Credit Cards",
-      "company": "iwoca",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Software Engineering",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:14.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-credit-cards-london-84371",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/iwoca/senior-full-stack-engineer-credit-cards-london-84371",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "ab761a65751434bc",
@@ -4253,7 +4828,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "3384c1d041f1bebe",
@@ -4276,7 +4851,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "db8a8858f140b7d9",
@@ -4299,7 +4874,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "82bd69b33e05a082",
@@ -4322,145 +4897,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
-    },
-    {
-      "id": "14d1bab2b8ed574d",
-      "title": "Senior Business Systems Engineer",
-      "company": "Volta",
-      "location": "United Kingdom - London (Hybrid)",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-business-systems-engineer-united-kingdom-london-hybrid-191774",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-business-systems-engineer-united-kingdom-london-hybrid-191774",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
-    },
-    {
-      "id": "1dc8b574c553f0de",
-      "title": "Senior Manager, Document Control",
-      "company": "Volta",
-      "location": "United Kingdom - Remote",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-manager-document-control-london-10804",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/volta/senior-manager-document-control-london-10804",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "d6cc1503ff2e4409",
-      "title": "Digital Design Programme Director",
-      "company": "Volta",
-      "location": "United Kingdom - Remote",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/volta/digital-design-programme-director-london-36945",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/volta/digital-design-programme-director-london-36945",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "3528dba2d86862a2",
-      "title": "Strategic Account Manager",
-      "company": "Monday.com",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Sales and Business Development",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/strategic-account-manager-london-425709",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/strategic-account-manager-london-425709",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "4970a88d91fbbbf9",
-      "title": "Scale Customer Success Manager",
-      "company": "Monday.com",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/scale-customer-success-manager-london-136744",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/mondaycom/scale-customer-success-manager-london-136744",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
-    },
-    {
-      "id": "17e8d1357c0983f6",
-      "title": "Lifecycle (Partner) Marketing Manager",
-      "company": "ClassPass",
-      "location": "United Kingdom",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Marketing and Growth",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T09:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/classpass/lifecycle-partner-marketing-manager-united-kingdom-86909",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/classpass/lifecycle-partner-marketing-manager-united-kingdom-86909",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.545Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "4b6fe03174ccd88b",
@@ -4483,7 +4920,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "423ef8b2abd63c05",
@@ -4506,7 +4943,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "dace872b38af012a",
@@ -4529,7 +4966,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "3f05555fb4ee1e98",
@@ -4552,7 +4989,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "0ba3e0ebb7a77f90",
@@ -4575,7 +5012,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.141Z"
     },
     {
       "id": "4a51048b632dad05",
@@ -4598,7 +5035,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "f1ead78c66abeaea",
@@ -4621,7 +5058,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "6ca7067d73af6723",
@@ -4644,7 +5081,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "103812e2a9bcf439",
@@ -4667,7 +5104,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "38ccab4e6ff37d20",
@@ -4690,7 +5127,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "7faea561160b0f3e",
@@ -4713,7 +5150,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.540Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "770e9b70f066a61c",
@@ -4736,7 +5173,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "440f2044749e8504",
@@ -4759,7 +5196,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "b2c16fa462f3d83d",
@@ -4782,7 +5219,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "9ef0e0b0df3a8e91",
@@ -4805,7 +5242,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "aff12cff89cf3f03",
@@ -4828,30 +5265,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
-    },
-    {
-      "id": "46c8bfe54b1cca80",
-      "title": "Senior Machine Learning Scientist (Viator)",
-      "company": "tripadvisor",
-      "location": "London",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "AI and Machine Learning",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T06:55:21.000Z",
-      "applyUrl": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/senior-machine-learning-scientist-viator-london-171740",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/tripadvisor/senior-machine-learning-scientist-viator-london-171740",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "3f6642ac4ac9c71e",
@@ -4874,7 +5288,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "072d75c6e4456898",
@@ -4897,7 +5311,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "9c26af270c652e5f",
@@ -4920,7 +5334,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "0e6d9178f4caebb4",
@@ -4943,7 +5357,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "1c1a6bac64676c9e",
@@ -4966,7 +5380,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "03e56f2271b0ea10",
@@ -4989,7 +5403,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "5cc5915c8dfd2b27",
@@ -5012,7 +5426,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.241Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "0138d9b3d825f0de",
@@ -5035,7 +5449,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "2a6eb65d827eb711",
@@ -5058,7 +5472,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "304c327ab8f55554",
@@ -5081,7 +5495,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "57ea685c3483ce30",
@@ -5104,7 +5518,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "bc821274cd6ccfd2",
@@ -5127,7 +5541,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "2b0643594f9c283f",
@@ -5150,7 +5564,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "5902850856393cb4",
@@ -5173,7 +5587,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "0e60fe8ce7305093",
@@ -5196,7 +5610,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "123f50f5d6cbf5a3",
@@ -5219,7 +5633,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "e8e95300f36551a1",
@@ -5242,7 +5656,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "07e343e4ab2d40ab",
@@ -5265,7 +5679,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "58b9152d60813759",
@@ -5288,7 +5702,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "caf9150a4433e233",
@@ -5311,7 +5725,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "733f3e433c98ee2f",
@@ -5334,7 +5748,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "97969277cefd00b0",
@@ -5357,7 +5771,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "364f4fcd1c1609ee",
@@ -5380,7 +5794,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "c9ca7a66725c14df",
@@ -5403,7 +5817,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "542456d94c76a388",
@@ -5426,7 +5840,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "d44eb3ba6f76b996",
@@ -5449,7 +5863,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "4ef3cd113c4afdc3",
@@ -5472,7 +5886,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "0e9c02871257e2e8",
@@ -5495,7 +5909,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "5d99970709f8abfc",
@@ -5518,7 +5932,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.546Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "b1d40decf680f78d",
@@ -5541,7 +5955,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "7d7c34ea3657f481",
@@ -5564,7 +5978,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "e85fb54b4f35d3a4",
@@ -5587,7 +6001,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "6b6fff9844b74aed",
@@ -5610,7 +6024,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "37da2fd41c9b7c5a",
@@ -5633,7 +6047,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.142Z"
     },
     {
       "id": "67b3c30995959b59",
@@ -5656,7 +6070,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "635ff4c90d7828bb",
@@ -5679,7 +6093,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "614f879f7bc752f9",
@@ -5702,7 +6116,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "c9fcde626bc31782",
@@ -5725,7 +6139,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "30a81cce20b599c1",
@@ -5748,7 +6162,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "ecdae6f4423d7ee8",
@@ -5771,7 +6185,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "f5ef1806f2bc4e9e",
@@ -5794,7 +6208,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "c938e90f7a4ea06c",
@@ -5817,7 +6231,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "757d28ad79c7640b",
@@ -5840,7 +6254,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "a046bddc2ba04cf7",
@@ -5863,7 +6277,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "15365c63d50a7b9a",
@@ -5886,7 +6300,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "3873396b032e6796",
@@ -5909,7 +6323,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "7df4df308bbfa9bb",
@@ -5932,7 +6346,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.469Z"
     },
     {
       "id": "c8aaaefa1d342743",
@@ -5955,7 +6369,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "837523c6310acb42",
@@ -5978,7 +6392,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "f56c72f383ad01aa",
@@ -6001,7 +6415,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "2e663968114bb8ae",
@@ -6024,7 +6438,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "5cf4498d63b5b9bd",
@@ -6047,7 +6461,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "2d91e650a63f9c9b",
@@ -6070,7 +6484,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "9eefd965345fd344",
@@ -6093,7 +6507,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "b7f3b4e533ecfc66",
@@ -6116,7 +6530,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "e098285ae8d66ef8",
@@ -6139,7 +6553,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "0fcd154d9b38ef34",
@@ -6162,7 +6576,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "446b58eda22e66f3",
@@ -6185,7 +6599,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "4dad321b6998bd9b",
@@ -6208,7 +6622,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "c9cf6f68175ecad6",
@@ -6231,7 +6645,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.541Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "a8c70f91f5ab057a",
@@ -6254,7 +6668,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "4bfa532c5104ecce",
@@ -6277,7 +6691,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "93af87d17db0e719",
@@ -6300,7 +6714,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "c2b1a5907676352f",
@@ -6323,7 +6737,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "c7c23a392bcf87da",
@@ -6346,7 +6760,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "b56f918e5c0ae41b",
@@ -6369,7 +6783,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "0c1bd87928445c58",
@@ -6392,7 +6806,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "d438cee60a036000",
@@ -6415,7 +6829,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "55ee24ddcf144d95",
@@ -6438,7 +6852,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "619ec8a8055d02ef",
@@ -6461,7 +6875,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "9adce6cd47c245ea",
@@ -6484,7 +6898,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "c4014eed744860fe",
@@ -6507,7 +6921,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "7c14a6baee9e4dcb",
@@ -6530,7 +6944,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "ec8b47fb7c4ca05f",
@@ -6553,7 +6967,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.148Z"
     },
     {
       "id": "80a8c8b647a5977e",
@@ -6576,7 +6990,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "b1f456ad6a48caf5",
@@ -6599,7 +7013,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "7118cbab7a36b0f6",
@@ -6622,7 +7036,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.550Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "53f59d17c7be764e",
@@ -6645,7 +7059,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "98e02c2f980a8990",
@@ -6668,7 +7082,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "a88d154a8e31c427",
@@ -6691,7 +7105,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "35ea2f7ab63a4cf8",
@@ -6714,7 +7128,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "56df3bf89ba20382",
@@ -6737,53 +7151,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
-    },
-    {
-      "id": "64688b3fcc28bbee",
-      "title": "AIT Mechanical Engineer (Lunar Lander)",
-      "company": "The Exploration Company",
-      "location": "Bordeaux, France",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Mechanical and Electrical Engineering",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T03:40:15.000Z",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/ait-mechanical-engineer-lunar-lander-bordeaux-491773",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/ait-mechanical-engineer-lunar-lander-bordeaux-491773",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
-    },
-    {
-      "id": "c823811e3d200744",
-      "title": "Principal Configuration Manager",
-      "company": "The Exploration Company",
-      "location": "Bordeaux, France",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T03:40:15.000Z",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/principal-configuration-manager-bordeaux-178609",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/the-exploration-company/principal-configuration-manager-bordeaux-178609",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "6728374daa3a96ac",
@@ -6806,7 +7174,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "c05f84aad1534e18",
@@ -6829,7 +7197,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "da720ec760d00aaa",
@@ -6852,7 +7220,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "f388a925d128e473",
@@ -6875,7 +7243,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "d00f16978c99b941",
@@ -6898,7 +7266,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "6e4e8c779bb531c8",
@@ -6921,7 +7289,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "86475db42abb67fa",
@@ -6944,7 +7312,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "95fc21a1ae1352ce",
@@ -6967,7 +7335,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "13a5e6e6045a2695",
@@ -6990,7 +7358,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "55481d5588044b2f",
@@ -7013,7 +7381,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "6c63077248ebd4c9",
@@ -7036,7 +7404,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.143Z"
     },
     {
       "id": "d70095fa1f2b895d",
@@ -7059,7 +7427,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "1ca595a39ba1b602",
@@ -7082,7 +7450,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "97dfe2a92c415608",
@@ -7105,7 +7473,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "7ff7d953d7557df1",
@@ -7128,7 +7496,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "7dbb207fc4498f5d",
@@ -7151,7 +7519,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "b8d8afe38d7f5037",
@@ -7174,7 +7542,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "0fd80a0b5a40b1ac",
@@ -7197,7 +7565,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "be3041d2eb9bb5c3",
@@ -7220,7 +7588,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "cb737bf6c9457c4b",
@@ -7243,7 +7611,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "586f70ab42fa82ae",
@@ -7266,7 +7634,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "973a4c5a6c7991a4",
@@ -7289,7 +7657,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "c550e4ef545e552e",
@@ -7312,7 +7680,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "430a8bb1d7f209a2",
@@ -7335,7 +7703,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "1e552adc9b291130",
@@ -7358,7 +7726,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "fcbde87a49f49344",
@@ -7381,7 +7749,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "eed8bbd417f9b2d1",
@@ -7404,7 +7772,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "6fc8bfd38ccd452f",
@@ -7427,7 +7795,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.542Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "c03853c964358a79",
@@ -7450,7 +7818,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "92be2972deab8356",
@@ -7473,7 +7841,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "b74692ecf9a8feca",
@@ -7496,53 +7864,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
-    },
-    {
-      "id": "2209bbe28ff8015f",
-      "title": "Ingénieur Intégration Logicielle H/F",
-      "company": "Median Technologies",
-      "location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T03:31:25.000Z",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/median-technologies/ingenieur-integration-logicielle-h-f-valbonne-370120",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/median-technologies/ingenieur-integration-logicielle-h-f-valbonne-370120",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
-    },
-    {
-      "id": "0298fea2f49c80d8",
-      "title": "Ingénieur en Test Logiciel F/H",
-      "company": "Median Technologies",
-      "location": "Valbonne, Provence-Alpes-Côte d'Azur, France",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T03:31:25.000Z",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/median-technologies/ingenieur-en-test-logiciel-f-h-valbonne-35240",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/median-technologies/ingenieur-en-test-logiciel-f-h-valbonne-35240",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "62477eaeb41c8fa8",
@@ -7565,7 +7887,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "5c41e257b6cf33fb",
@@ -7588,7 +7910,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "372f266f892d8ae6",
@@ -7611,7 +7933,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "5505d6f2e40333f6",
@@ -7634,7 +7956,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.144Z"
     },
     {
       "id": "08a1a94cfb3dd1d1",
@@ -7657,7 +7979,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "60a45ed1d86a8f38",
@@ -7680,7 +8002,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "51dec65bdec340db",
@@ -7703,30 +8025,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.543Z"
-    },
-    {
-      "id": "7c3749841aff1f3f",
-      "title": "Ingénieur Mécanique",
-      "company": "Kickmaker",
-      "location": "Lyon",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T03:06:53.000Z",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/kickmaker/ingenieur-mecanique-lyon-8290",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/kickmaker/ingenieur-mecanique-lyon-8290",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "5d5eb820874c63f5",
@@ -7749,7 +8048,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "75277f77161bb83a",
@@ -7772,53 +8071,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
-    },
-    {
-      "id": "20ec708756f6ce08",
-      "title": "Senior Product Marketing Manager - Treasury M/F",
-      "company": "Agicap",
-      "location": "Lyon 🇫🇷",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Finance",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T03:06:51.000Z",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/agicap/senior-product-marketing-manager-treasury-m-f-lyon-62221",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/agicap/senior-product-marketing-manager-treasury-m-f-lyon-62221",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
-    },
-    {
-      "id": "9dd0a8b07f4c7d26",
-      "title": "Senior Software Engineer – Reporting & IA (F/H)",
-      "company": "Agicap",
-      "location": "Lyon 🇫🇷",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Software Engineering",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T03:06:51.000Z",
-      "applyUrl": "https://www.arbeitnow.fr/jobs/companies/agicap/senior-software-engineer-reporting-ia-f-h-lyon-307514",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/agicap/senior-software-engineer-reporting-ia-f-h-lyon-307514",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.547Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "549398d37867e030",
@@ -7841,7 +8094,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "ecb1a43fc399262e",
@@ -7864,7 +8117,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "a3063e823140acc1",
@@ -7887,7 +8140,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "e29e58f9c06e910c",
@@ -7910,7 +8163,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "09fb717007b393f9",
@@ -7933,7 +8186,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "e904546dd51b838a",
@@ -7956,7 +8209,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "d59487a688512a4d",
@@ -7979,7 +8232,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "f561f7c5e47c4b76",
@@ -8002,7 +8255,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "c0e7ac897188c2e8",
@@ -8025,7 +8278,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "0af89977c060528a",
@@ -8048,7 +8301,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "2403d975e3a82822",
@@ -8071,7 +8324,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "26e923be7d348750",
@@ -8094,7 +8347,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "f25449597d370a68",
@@ -8117,7 +8370,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.242Z"
+      "fetchedAt": "2026-12-19T22:39:22.470Z"
     },
     {
       "id": "515b64a4229f9296",
@@ -8140,7 +8393,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.750Z"
     },
     {
       "id": "ee4d640ed6b3635a",
@@ -8163,7 +8416,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "3cb58e23a7d4e7d2",
@@ -8186,7 +8439,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "3777e6fa8a07e8cd",
@@ -8209,7 +8462,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "3f4ddd90810a54c5",
@@ -8232,53 +8485,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
-    },
-    {
-      "id": "626a2808de0b2ea3",
-      "title": "(Junior) Account Executive (m/w/d)",
-      "company": "Eye Security",
-      "location": "Germany",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Sales and Business Development",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T00:40:20.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/eye-security/junior-account-executive-berlin-52289",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eye-security/junior-account-executive-berlin-52289",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
-    },
-    {
-      "id": "8d714486c0210f55",
-      "title": "(Senior) Account Executive - (m/w/d)",
-      "company": "Eye Security",
-      "location": "Germany",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Sales and Business Development",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T00:40:19.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-account-executive-berlin-211691",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/eye-security/senior-account-executive-berlin-211691",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.145Z"
     },
     {
       "id": "de5b9dcc13c439cb",
@@ -8301,7 +8508,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "77f7ce34340f1f7b",
@@ -8324,7 +8531,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "baccaa3b7c8ef1df",
@@ -8347,7 +8554,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "690b7dd932b45ae9",
@@ -8370,30 +8577,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
-    },
-    {
-      "id": "5254d1e39de45c90",
-      "title": "Growth Management Intern (w/m/d)",
-      "company": "Liqid Lig",
-      "location": "Berlin",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T00:40:14.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/liqid-lig/growth-management-intern-berlin-363237",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "6cbeaa839d056bf6",
@@ -8416,99 +8600,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
-    },
-    {
-      "id": "72923ad875a15f99",
-      "title": "Senior Structures Design Engineer (all genders)",
-      "company": "væridion",
-      "location": "Munich HQ",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T00:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-design-engineer-all-genders-munich-320666",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-design-engineer-all-genders-munich-320666",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
-    },
-    {
-      "id": "85d601049676fbb6",
-      "title": "Senior Structures Materials & Processes Engineer (all genders)",
-      "company": "væridion",
-      "location": "Munich HQ",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T00:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-materials-processes-engineer-all-genders-munich-307699",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-structures-materials-processes-engineer-all-genders-munich-307699",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
-    },
-    {
-      "id": "feac15461fed1ad4",
-      "title": "Senior High Voltage Systems Engineer (all genders)",
-      "company": "væridion",
-      "location": "Munich HQ",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-19T00:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-high-voltage-systems-engineer-all-genders-munich-401031",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-high-voltage-systems-engineer-all-genders-munich-401031",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
-    },
-    {
-      "id": "6deaaec83d50e1ed",
-      "title": "Senior BMS Software Engineer (all genders)",
-      "company": "væridion",
-      "location": "Munich HQ",
-      "scope": "country",
-      "workMode": "On site",
-      "field": "Software Engineering",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-12-19T00:40:13.000Z",
-      "applyUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.com/jobs/companies/vaeridion/senior-bms-software-engineer-all-genders-munich-89627",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.544Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "e9d22496ba71cdff",
@@ -8531,7 +8623,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "39a969bed8402707",
@@ -8554,7 +8646,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "946607cd3d50f506",
@@ -8577,7 +8669,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "7e5ee3b400afd013",
@@ -8600,30 +8692,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
-    },
-    {
-      "id": "e650b58a899c9693",
-      "title": "C003825 Principal Project Manager (NS) - FRI 8 Jan SOLE SOURCE",
-      "company": "Emw",
-      "location": "The Hague, Netherlands",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-18T22:20:13.000Z",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/emw/c003825-principal-project-manager-ns-fri-8-jan-sole-source-the-hague-274223",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/emw/c003825-principal-project-manager-ns-fri-8-jan-sole-source-the-hague-274223",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "55df2dcb7d9b7648",
@@ -8646,7 +8715,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "d03c96ae1526e080",
@@ -8669,7 +8738,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "945fb6b3946cbbcb",
@@ -8692,30 +8761,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
-    },
-    {
-      "id": "89866211a71ee14c",
-      "title": "Senior Manager, Compliance Risk Assessment",
-      "company": "Asm",
-      "location": "Not stated",
-      "scope": "not stated",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-18T21:55:21.000Z",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/asm/senior-manager-compliance-risk-assessment-415882",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/asm/senior-manager-compliance-risk-assessment-415882",
-      "eligibility": {
-        "openToNigeria": "not stated",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "not stated",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.152Z"
     },
     {
       "id": "ba15dc7ad6047be2",
@@ -8738,7 +8784,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "f70fe70e81cf8d85",
@@ -8761,30 +8807,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
-    },
-    {
-      "id": "78b73bc0499f5f28",
-      "title": "Senior netwerk infrastructuur engineer",
-      "company": "Centraal Bureau voor de Statistiek",
-      "location": "Den Haag, Zuid-Holland, Nederland",
-      "scope": "country",
-      "workMode": "On site",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-18T21:31:37.000Z",
-      "applyUrl": "https://www.arbeitnow.nl/jobs/companies/centraal-bureau-voor-de-statistiek/senior-netwerk-infrastructuur-engineer-den-haag-238010",
-      "source": "Arbeitnow",
-      "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/centraal-bureau-voor-de-statistiek/senior-netwerk-infrastructuur-engineer-den-haag-238010",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": 7
-      },
-      "fetchedAt": "2026-12-19T17:58:21.551Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "5eadb652f2164581",
@@ -8807,7 +8830,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "5e4cba69e00360a7",
@@ -8830,7 +8853,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "7c3dde0b82e52c67",
@@ -8853,7 +8876,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.149Z"
     },
     {
       "id": "9d310a4978724121",
@@ -8876,7 +8899,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "4ff0a36be35a67b1",
@@ -8899,7 +8922,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "350ff9885708d74b",
@@ -8922,7 +8945,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "795e7264b498679d",
@@ -8945,7 +8968,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "c4dc720aafb687ec",
@@ -8968,7 +8991,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "7ec3ea6873ba3373",
@@ -8991,7 +9014,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "c55945b3f1fb9628",
@@ -9014,7 +9037,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "276acbe4be64f65d",
@@ -9037,7 +9060,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "fb381d5e26b089d9",
@@ -9060,7 +9083,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "c16bc5071a419109",
@@ -9083,7 +9106,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "a17dd2c4a5cb333b",
@@ -9106,7 +9129,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "0a9e3e91f1e90697",
@@ -9129,7 +9152,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "7645323238b12c65",
@@ -9152,7 +9175,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "4cb9d13b924806da",
@@ -9175,7 +9198,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "d6d3d3d28a5d845b",
@@ -9198,7 +9221,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "1281759d5961462c",
@@ -9221,7 +9244,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.548Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "6b960dccd092ecaa",
@@ -9244,7 +9267,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "49662425a14d70da",
@@ -9267,7 +9290,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "0690d3e0f122c525",
@@ -9294,7 +9317,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.372Z"
+      "fetchedAt": "2026-12-19T22:39:21.972Z"
     },
     {
       "id": "33a1271551a4a6ab",
@@ -9317,7 +9340,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "31cd37dc660b1dba",
@@ -9340,7 +9363,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "7441c2a09c770f3d",
@@ -9363,7 +9386,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "a0c9be7a10ec9752",
@@ -9386,7 +9409,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "6b95e2b26442d54e",
@@ -9413,7 +9436,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.373Z"
+      "fetchedAt": "2026-12-19T22:39:21.974Z"
     },
     {
       "id": "d615094d269a5c91",
@@ -9436,7 +9459,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "a8fc563271f7d3dc",
@@ -9459,7 +9482,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "30e8b63f39b7c575",
@@ -9486,7 +9509,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.373Z"
+      "fetchedAt": "2026-12-19T22:39:21.974Z"
     },
     {
       "id": "5e53e1bd9fc97c21",
@@ -9513,7 +9536,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.373Z"
+      "fetchedAt": "2026-12-19T22:39:21.974Z"
     },
     {
       "id": "24adb5cc58abcce5",
@@ -9536,7 +9559,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "c2128526a328139b",
@@ -9559,7 +9582,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "2fe9e95069fe0110",
@@ -9582,7 +9605,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "3602ad62edb3ce22",
@@ -9609,7 +9632,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.975Z"
     },
     {
       "id": "be06b852d1e04585",
@@ -9632,7 +9655,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "19840e20be7047d9",
@@ -9655,7 +9678,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.150Z"
     },
     {
       "id": "15a544d2de2034e8",
@@ -9682,7 +9705,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.975Z"
     },
     {
       "id": "d6e962801b0e35eb",
@@ -9705,7 +9728,7 @@
         "scope": "not stated",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.549Z"
+      "fetchedAt": "2026-12-19T22:39:22.151Z"
     },
     {
       "id": "aa546da84115b054",
@@ -9732,7 +9755,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.975Z"
     },
     {
       "id": "de23238d3156af30",
@@ -9759,7 +9782,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.975Z"
     },
     {
       "id": "60def0af5bfc11c4",
@@ -9786,7 +9809,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.976Z"
     },
     {
       "id": "eb03f1dc62406717",
@@ -9813,7 +9836,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.976Z"
     },
     {
       "id": "106f1b6675038af3",
@@ -9836,7 +9859,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "752e067c5514d01c",
@@ -9863,7 +9886,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.976Z"
     },
     {
       "id": "0773efd74c6197f6",
@@ -9890,7 +9913,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.374Z"
+      "fetchedAt": "2026-12-19T22:39:21.976Z"
     },
     {
       "id": "4da9836508a081c9",
@@ -9917,7 +9940,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.977Z"
     },
     {
       "id": "e7d8c29ac6d6bc4d",
@@ -9944,7 +9967,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.977Z"
     },
     {
       "id": "75c70bacfa1aaa66",
@@ -9971,7 +9994,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.977Z"
     },
     {
       "id": "c0fb93cc1c561be3",
@@ -9998,7 +10021,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.977Z"
     },
     {
       "id": "87a520c473fdcecc",
@@ -10025,7 +10048,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.977Z"
     },
     {
       "id": "d2fc0f44c74b2428",
@@ -10052,7 +10075,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "3ec06a4537931b00",
@@ -10079,7 +10102,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "f706b49ffbe441ec",
@@ -10106,7 +10129,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "82a0d05da3a603fb",
@@ -10133,7 +10156,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "b2aa73037101647c",
@@ -10160,7 +10183,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "5608723997c3a566",
@@ -10187,7 +10210,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "1962a5817ed7c604",
@@ -10214,7 +10237,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "008217f0e0690e39",
@@ -10241,7 +10264,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.978Z"
     },
     {
       "id": "798fe237a3a5c2ad",
@@ -10268,7 +10291,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.375Z"
+      "fetchedAt": "2026-12-19T22:39:21.979Z"
     },
     {
       "id": "b5e9ad755e729f88",
@@ -10295,7 +10318,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.979Z"
     },
     {
       "id": "445f7423970d893a",
@@ -10322,7 +10345,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.979Z"
     },
     {
       "id": "7e5043d28bba3b88",
@@ -10349,7 +10372,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.979Z"
     },
     {
       "id": "1f8c28594298efd9",
@@ -10376,7 +10399,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.979Z"
     },
     {
       "id": "e558eeefe5a603e2",
@@ -10403,7 +10426,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.979Z"
     },
     {
       "id": "4f48e1b32e95d090",
@@ -10430,7 +10453,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "3d73443317beb833",
@@ -10457,7 +10480,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "c21c6c5185d21615",
@@ -10480,7 +10503,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.750Z"
     },
     {
       "id": "d0656703464b8e2c",
@@ -10503,7 +10526,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.752Z"
     },
     {
       "id": "ef5dacaa417d190e",
@@ -10530,7 +10553,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "45e55380fb677086",
@@ -10553,7 +10576,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "b0db0573b8961254",
@@ -10580,7 +10603,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "5c0ac250e150ea47",
@@ -10607,7 +10630,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "53deade39f2aa4cd",
@@ -10634,7 +10657,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "93bbd89c45b98c72",
@@ -10661,7 +10684,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "87cc4ab939aace6f",
@@ -10688,7 +10711,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "642f345bfff32ba7",
@@ -10715,7 +10738,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.376Z"
+      "fetchedAt": "2026-12-19T22:39:21.980Z"
     },
     {
       "id": "d7eaa13929cd2b9b",
@@ -10742,7 +10765,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "3ddc0cd242da7aa7",
@@ -10769,7 +10792,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "52b194da57e8808a",
@@ -10796,7 +10819,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "f5ff5536af63ee59",
@@ -10824,7 +10847,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "7e8e30ab14fceb7a",
@@ -10847,7 +10870,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "e7818eff31e676b3",
@@ -10874,7 +10897,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "02606e8c12896d15",
@@ -10901,7 +10924,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "6a0716a5a0f70ebe",
@@ -10928,7 +10951,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "1ac11d73b2a3f7be",
@@ -10955,7 +10978,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "173e3a96f15b580a",
@@ -10982,7 +11005,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.981Z"
     },
     {
       "id": "0e6bb18a6fa3490c",
@@ -11009,7 +11032,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.982Z"
     },
     {
       "id": "078b20ab135c8717",
@@ -11036,7 +11059,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.982Z"
     },
     {
       "id": "6e1dbe7fe3ff09ab",
@@ -11063,7 +11086,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.982Z"
     },
     {
       "id": "788f8e92b18c9183",
@@ -11086,7 +11109,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.752Z"
     },
     {
       "id": "84ca27be28b21fc6",
@@ -11113,7 +11136,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "a0e21e2d2753b4f6",
@@ -11140,7 +11163,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "503de581cce52f31",
@@ -11163,7 +11186,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "c8e0560910e65c77",
@@ -11186,7 +11209,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.752Z"
     },
     {
       "id": "864688c02a085d58",
@@ -11209,7 +11232,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "afd3257d64ad1f24",
@@ -11236,7 +11259,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "5aafb82cfe119922",
@@ -11263,7 +11286,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "85776e808c15f391",
@@ -11290,7 +11313,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.377Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "4bfd71b49f712866",
@@ -11317,7 +11340,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "9934b9e6ac4759f3",
@@ -11344,7 +11367,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "560db5af17612fb5",
@@ -11367,7 +11390,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "671531df9fdcdfa5",
@@ -11394,7 +11417,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "ede706216547a193",
@@ -11421,7 +11444,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "8ce76e488d62daa2",
@@ -11448,7 +11471,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "864fba19639dba01",
@@ -11475,7 +11498,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "56896b635725b7f7",
@@ -11502,7 +11525,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "69d93e64ef7c38bc",
@@ -11529,7 +11552,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.983Z"
     },
     {
       "id": "7082c80b3b31bbaf",
@@ -11556,7 +11579,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "91786d6d5e658b15",
@@ -11583,7 +11606,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "eefb37a375791ea9",
@@ -11610,7 +11633,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "40b3d4488938e5b2",
@@ -11637,7 +11660,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "e980efcd124a259a",
@@ -11664,7 +11687,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "182efa3bacf7aa8a",
@@ -11691,7 +11714,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "5346e00e66eb9eec",
@@ -11718,7 +11741,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "70d252c25b816562",
@@ -11745,7 +11768,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "b5129087466f9e23",
@@ -11772,7 +11795,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "b4c1d89f106488bb",
@@ -11799,7 +11822,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "c18e0952c4b88f52",
@@ -11822,7 +11845,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "f75617a9de583c2f",
@@ -11845,7 +11868,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.752Z"
     },
     {
       "id": "72d63fddbe71bf98",
@@ -11868,7 +11891,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "3d3d5961c6cae6a3",
@@ -11895,7 +11918,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "81b64414058223a6",
@@ -11922,7 +11945,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.984Z"
     },
     {
       "id": "0315e629b61ff6ac",
@@ -11949,7 +11972,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "10992c05a08884d6",
@@ -11976,7 +11999,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "04d01a2cd7fb10d3",
@@ -11999,7 +12022,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "13b8a8a75d5a59f4",
@@ -12026,7 +12049,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "bcf1de72f7ce09ac",
@@ -12049,7 +12072,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.755Z"
     },
     {
       "id": "1533e02b3740d2a7",
@@ -12076,7 +12099,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "79e0cf0fe403583a",
@@ -12103,7 +12126,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "8e5ed8d81fae756b",
@@ -12130,7 +12153,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "1313b12464f97ce2",
@@ -12153,7 +12176,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.752Z"
     },
     {
       "id": "0519cbc62c49a51e",
@@ -12180,7 +12203,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "e960a2e2e9c0dce0",
@@ -12207,7 +12230,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "a31e49efce1e9f55",
@@ -12234,7 +12257,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "d76cc931132e111f",
@@ -12261,7 +12284,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "748c5b9b4a69a30c",
@@ -12288,7 +12311,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.378Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "7054b348972e1c2e",
@@ -12315,7 +12338,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.985Z"
     },
     {
       "id": "edd5edb2b27671ee",
@@ -12342,7 +12365,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "f635149e44d9e80f",
@@ -12369,7 +12392,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "d372cffabebedd15",
@@ -12396,7 +12419,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "8faf9a3ba1b25749",
@@ -12423,7 +12446,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "171dd1e13b6ea5cd",
@@ -12450,7 +12473,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "6b27819412677b92",
@@ -12477,7 +12500,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "536e2eba57f08885",
@@ -12504,7 +12527,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "095c85bad1df43cc",
@@ -12531,7 +12554,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "f450b6856a4422f8",
@@ -12558,7 +12581,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "1718a19c52778160",
@@ -12585,7 +12608,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "69db5398412e69a3",
@@ -12612,7 +12635,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:21.379Z"
+      "fetchedAt": "2026-12-19T22:39:21.986Z"
     },
     {
       "id": "6f0164f9e49eee14",
@@ -12640,7 +12663,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "25243839d3967dbf",
@@ -12663,7 +12686,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "6c07eb0a7427b974",
@@ -12686,7 +12709,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "8140a4019c6c810c",
@@ -12709,7 +12732,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "35d8b693843ed8fc",
@@ -12732,7 +12755,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.483Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "52c18974cb63c9e7",
@@ -12755,7 +12778,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.482Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "1901c8d925b8f888",
@@ -12778,7 +12801,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.483Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "3a5b7846030d3548",
@@ -12801,7 +12824,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.483Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "6ff41ebb18c85b17",
@@ -12824,7 +12847,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.752Z"
     },
     {
       "id": "21dfe33d88b0dd10",
@@ -12847,7 +12870,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "4e776c8719367f5f",
@@ -12870,7 +12893,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "d8ae76680ecf565a",
@@ -12893,7 +12916,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "4197034df7e5ff85",
@@ -12916,7 +12939,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "8c7c49087de3765c",
@@ -12939,7 +12962,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "39db2f54f79da004",
@@ -12962,7 +12985,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.756Z"
     },
     {
       "id": "82c46b4020cf3c36",
@@ -12985,7 +13008,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "f47c273300f21a26",
@@ -13008,7 +13031,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "cc565c7be202590b",
@@ -13036,7 +13059,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "af2c4bb61be50da9",
@@ -13059,7 +13082,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "230778539cf0217c",
@@ -13082,7 +13105,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "c21189f613e7003e",
@@ -13105,7 +13128,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "46353c1afb800b36",
@@ -13133,7 +13156,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "52a5b8bf7933881c",
@@ -13156,7 +13179,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.484Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "d616434f59b59b0c",
@@ -13179,7 +13202,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "c35358dc7a96897e",
@@ -13202,7 +13225,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "0e521a1d94ba7f80",
@@ -13225,7 +13248,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "f8876cfe39403a2b",
@@ -13248,7 +13271,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "89bc2c11d4806748",
@@ -13271,7 +13294,30 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
+    },
+    {
+      "id": "644addd59da084a8",
+      "title": "Mortgage Loan Originators",
+      "company": "Standard Mortgage Group LLC",
+      "location": "USA Only",
+      "scope": "country",
+      "workMode": "Remote",
+      "field": null,
+      "fieldSource": null,
+      "salary": null,
+      "postedDate": "2026-12-09T21:41:02.000Z",
+      "applyUrl": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators",
+      "source": "WeWorkRemotely",
+      "sourceUrl": "https://weworkremotely.com/remote-jobs/standard-mortgage-group-llc-mortgage-loan-originators",
+      "eligibility": {
+        "openToNigeria": "no",
+        "openToAfrica": "not stated",
+        "openToWorldwide": "not stated",
+        "scope": "country",
+        "timezoneOverlapWAT": null
+      },
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "5ff6f988b021c97d",
@@ -13294,30 +13340,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
-    },
-    {
-      "id": "d1541b6379392c19",
-      "title": "Tax Preparation",
-      "company": "TAMBRIDGE FINANCIAL GROUP LLC",
-      "location": "USA Only",
-      "scope": "country",
-      "workMode": "Remote",
-      "field": null,
-      "fieldSource": null,
-      "salary": null,
-      "postedDate": "2026-12-09T21:40:46.000Z",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/tambridge-financial-group-llc-tax-preparation",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.754Z"
     },
     {
       "id": "43c1e25d22392f7e",
@@ -13340,7 +13363,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "0764e4189be5595e",
@@ -13363,7 +13386,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "be7f6c1d851f1cd7",
@@ -13386,7 +13409,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "dca399ae8f6cb67e",
@@ -13409,7 +13432,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "98288a6635ff4df7",
@@ -13432,7 +13455,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "d3070d3d7c7ed7ca",
@@ -13460,7 +13483,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "57bd53c95b29b3de",
@@ -13483,7 +13506,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "876f13cf2dcbd314",
@@ -13506,7 +13529,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "4de26a9b63558db3",
@@ -13529,7 +13552,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.757Z"
     },
     {
       "id": "ef2b513870880991",
@@ -13552,7 +13575,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.758Z"
     },
     {
       "id": "250f46ed49a10766",
@@ -13575,7 +13598,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.758Z"
     },
     {
       "id": "e512883813b235c5",
@@ -13598,7 +13621,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "dc3d02569e4d0f7d",
@@ -13621,7 +13644,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.758Z"
     },
     {
       "id": "f404e80c8a6f10bf",
@@ -13644,7 +13667,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.758Z"
     },
     {
       "id": "6a840202e4331ee5",
@@ -13667,7 +13690,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.485Z"
+      "fetchedAt": "2026-12-19T22:39:22.758Z"
     },
     {
       "id": "c59f108aa0998c07",
@@ -13690,7 +13713,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "bade555aa0a07344",
@@ -13718,7 +13741,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "987e0637599d42aa",
@@ -13746,7 +13769,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "22dddac18eb0430a",
@@ -13769,7 +13792,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "13688d8398cb3fc7",
@@ -13797,7 +13820,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.563Z"
     },
     {
       "id": "837ebe7c1893e3d7",
@@ -13820,7 +13843,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "2cadd88dbd766c61",
@@ -13843,7 +13866,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "e8981f9cee3bb8ba",
@@ -13866,7 +13889,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "7a393d18fdc9a3b9",
@@ -13894,7 +13917,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.564Z"
     },
     {
       "id": "df4098830538e051",
@@ -13917,7 +13940,7 @@
         "scope": "country",
         "timezoneOverlapWAT": 7
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.564Z"
     },
     {
       "id": "33dd81d608641a67",
@@ -13945,30 +13968,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
-    },
-    {
-      "id": "c4954b7df95c0ed7",
-      "title": "US ONLY! REMOTE- Customer Service! $16+/hour - Weekly Pay- Select Your Schedule",
-      "company": "Omni Interactions",
-      "location": "USA Only",
-      "scope": "country",
-      "workMode": "Remote",
-      "field": "Retail, E-commerce and Customer Service",
-      "fieldSource": "inferred",
-      "salary": null,
-      "postedDate": "2026-11-23T16:31:27.000Z",
-      "applyUrl": "https://weworkremotely.com/remote-jobs/omni-interactions-us-only-remote-customer-service-16-hour-weekly-pay-select-your-schedule",
-      "source": "WeWorkRemotely",
-      "sourceUrl": "https://weworkremotely.com/remote-jobs/omni-interactions-us-only-remote-customer-service-16-hour-weekly-pay-select-your-schedule",
-      "eligibility": {
-        "openToNigeria": "no",
-        "openToAfrica": "not stated",
-        "openToWorldwide": "not stated",
-        "scope": "country",
-        "timezoneOverlapWAT": null
-      },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.564Z"
     },
     {
       "id": "0f41eabd878cc04a",
@@ -13991,7 +13991,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "4e554ac27c783f33",
@@ -14019,7 +14019,7 @@
         "scope": "country",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.366Z"
+      "fetchedAt": "2026-12-19T22:39:22.564Z"
     },
     {
       "id": "e8072abcb0dff2a7",
@@ -14042,7 +14042,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "ab9a45f6976bab5a",
@@ -14065,7 +14065,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "7f1720ee3e20b888",
@@ -14088,7 +14088,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "4b187850f496214b",
@@ -14111,7 +14111,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "d300a2f72c727d2f",
@@ -14134,7 +14134,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "b4f15bad376f4d1d",
@@ -14157,7 +14157,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.480Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "b0e9bf3ad1f1bc90",
@@ -14180,7 +14180,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "d7bbb08b16adda02",
@@ -14203,7 +14203,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "462addf777b9f08f",
@@ -14226,7 +14226,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "117026a1755da7ee",
@@ -14249,7 +14249,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "0aec90aad463764f",
@@ -14272,7 +14272,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     },
     {
       "id": "e22b01b7911cee05",
@@ -14295,7 +14295,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "3f0e922e3ae0ab48",
@@ -14318,7 +14318,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.479Z"
+      "fetchedAt": "2026-12-19T22:39:22.751Z"
     },
     {
       "id": "c505dffc2c513b8f",
@@ -14341,7 +14341,7 @@
         "scope": "worldwide",
         "timezoneOverlapWAT": null
       },
-      "fetchedAt": "2026-12-19T17:58:22.481Z"
+      "fetchedAt": "2026-12-19T22:39:22.753Z"
     }
   ]
 }
